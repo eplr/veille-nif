@@ -11285,5 +11285,430 @@
     "autorite": "presse",
     "axe": null,
     "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "Office français de la biodiversité",
+    "titre": "Pas de carte à cette adresse",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 07:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFhUZC03VU1ZSDd0ejJhTHJuUWJoZHhDeXNsMThGNzhBX0pMVkxRN0dpSk9WTEpNbVhIbjIyNnU0d0hDQTlYUk05eklPb2dVd2s0c0hPX1pPVUJETl9TcW5DS3dFS21JRFptZEZ0NFdKRGszRzlvWTUyM0V5aVloTjJhVFBhejBIaG90TjJYendVT1U3dkhXbkhBbnpLT2dGV2g1UGlmY015Y0Z6ZVNvLV8tZw?oc=5",
+    "canal": "site",
+    "source_id": "ofb",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "Vert",
+    "titre": "Mistral Vibe, Euria, Apertus… Quelle IA générative choisir pour se libérer de ChatGPT et Gemini ?",
+    "themes": [
+      "Risques et dépendances"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 06:00:00 +0000",
+    "lien": "https://vert.eco/label-vert/mistral-vibe-euria-apertus-quelle-ia-generative-choisir-pour-se-liberer-de-chatgpt-et-gemini/",
+    "canal": "rss",
+    "source_id": "vert",
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "Les Echos",
+    "titre": "« C'est un business comme un autre » : la restauration, nouveau graal des jeunes diplômés d'écoles de commerce",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 11:00:35 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUWU5TndQa1llZ0N0R1I0b3dlcE5CV0w2emE4VzlxeVJwek4tdnF1SUVaTEN2cmdOLWctOW5aaVd0S1BtMXlHb1ltMUt4d0w3X2wtc1lSaWlNSEhGREFQYjJpT1NXQ1AzaEQtSFE3NnJXemJlTWJDdlc5N3BPYTN3aWFoYW1EVjBEQUo2TDlEcWdTRFNzSDRacEZGYWVMaDRSQ08xakxzY0lNUDlRUkZGVENNYmNrR1ZiV0NXZDZIV0FMbFVSM29KV2txZ3d5MXV3VUxFbGVrTW9zQVNldXV4d0hZRXNIVExHQ1Zabm9LQk8?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "La République des Pyrénées",
+    "titre": "Coarraze : le conseil municipal approuve le principe d’une candidature pour protéger sa forêt",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 14:25:47 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNC04dmVqVjhvM1QxTnFwbFpUT3V4N1I1eXZMOXdROEFveTlYN2pHaWZQbTc5cFdlaVhtNjE3NE5hV19GRGR0RFRxcDdUaExIdEp2ZVZUZ2FiOHotYThtVjF6NFJIWHNULUl2b2xvOWl6Zk4yN2VYWVJzVDRSSUt4c2c0SmN4SlJ0bGhKa2VtS1FwcWMwa1h4WXlOWXl1eTQ3clJ1XzdiMFh2SzB1bXFUT1dtRGMyY1VZRU43M1ZGM3E3aEdCRTR5ZENocC1JU0RHNkl4cVkwdEZqdTFQM3hfaTJQVVRXUnQzZ096OFQ1UVd4QjNFQ0QxNk1uUGUwdDhTTXdV?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "Slate.fr",
+    "titre": "L'agriculture intensive menace les zones humides françaises, et c'est un vrai problème",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sat, 21 Nov 2026 16:00:01 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0NJcjFnWV81VUZGd2NEbWtGOWhxQ3d1WFB5dFowcjVyYkFoQ1BiRTFwREh2b0ZfanZlLV82UDgtTGZ3b2ZtanBmLTRrcnZXVW9iRVRrRkdVdDFKNVVScHVCclRFZHVZTEZUd3BYOEJyV3hobzR2NElBTnpFWkVyME1waVgtZ05Fcl9wRnpUQzhjNGwxaHMxTllpWjBNbjY2eUtHckIwN0lCejU3ZHRPaXBZVkN1VE05dWlad1RjZlB1bzFDNF9OMlN30gHPAUFVX3lxTE1VMndMbW1YYzNrZHNRMDZfRTFxam03Rlpwc19NVzFnN093MjdfU1BFbnBPWTVJZDZJWHBvb1FRM3ZrY0RUQUZzMHZWRmNWbmJRUnNla2lrRW9vTk1EOTZtNWN3eHYxOTVjaWtXeWlCdDFJcHNZOGNyQWdTRGt2dDVaaWd3bDN3YkoyZUNaZlNRdGZhWTk5RWRhenVqRzd5M1hlTUlhdTRXTTlPVUJRc0xLaFg2N1NFRXBZM3ljTHgxMEFMMlhnVmZOM2x0SVVyWQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "L’Écho Républicain",
+    "titre": "Châteaudun : l'Escadrille Air Jeunesse initie les jeunes à l'aéronautique avec un projet de restauration d'avion",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 04:15:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbkM4bi1RRVFETG0wZmZNVjA4QURua01ubkZHdWdPSHBVVk5ORk10akJzUEpKZkxlM1BDLUowY3EtQUp5OTlWbXZUdzNaeDUzSVA3a1JGOF9jQzJ1UENfTUp0YWtjQlNUOVN5X1o5bkdZcndCZHZnZ25nb2EwMUZNXzZNb04xSVZ5MU1SUUMzamhNVTVSSDZjcmVQWmIzWENtbDU3bklZSmJTX2U3NnU4RGdYSjMxREdXRDQzX2puS08xZE9SQ0sycXdCQ1U0WEp3MjRYMmxiRGZOTmZKd3hvRWFSOXdTT3RKcnJFNVVNTVZVY21hcko0Q09kT3hCTzZXVTJUa0xvY3RlZ0sw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "L'Indépendant",
+    "titre": "Carrefour va lancer deux nouveaux concepts de restauration rapide : le premier magasin ouvrira d'ici la fin du mois dans une grande ville d'Occitanie",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Fri, 20 Nov 2026 09:36:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQd3F2bVRoblRGTGQ0N0oxS1JOS3FlSnJKaWFpMlFONmRxQjg3NTA1T0JQLUczcFJsbTB6VV9CWWN2dXpFRDA3UkhFWmVJRHJiY21pWm9OUnZRYTZwWjBkR0VtakNUcFluUzdHcTRyMEEzZEZHVWx6R2pJaGJRT2FUaWNPTm9JVmszOF9VMnRQTnYxdU5lS2VqX0FxSkVhcGhZaWwxN1lDMExlZDhTV0w4Vzl4MThZYk9NTjZJaWV5ODZRaFFDaDVKZXh5VjRiRDZ2RjRlRFN2MTNjMTU3di1hSUJxa0dBR0JES3pQdmMxUkQ4Q2VfeE5nNHhkbmVtNFI5MS15QnM2WGF2NVV0SUhibC15TmNsbUR0ZXJKUFUyQ1hzSkE?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "rsedatanews",
+    "titre": "SFDR : les contours des futurs fonds durables enfin connus",
+    "themes": [
+      "Réglementation et supervision",
+      "Instruments et marchés"
+    ],
+    "date_publication": "Fri, 20 Nov 2026 10:50:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdkN0VVJjMXhfbDY5bGJHTkV2OXRlZFpZRHluY1huVFk3TzNyYldfanJFLWlUdlJFakJEVGlKVXJZU0IzS3dkZ01WSXR6VmlSTEZDdlhQdFBsWDJEOVU1U21xNmFmOVRPYW5fLUlEajhjeUd0RGNadGU3U01mamtvR0d4UWVUQXpKWUJJc2ZMcTEwd29kelJ5blNXSFBRN1hHTDZBblo5Ym1ISXZVWG1oRUJlWlY1Tmdlam9RX2ZHa214V0duUW42MXBtYmNxV21peUHSAdcBQVVfeXFMTW9sRGlQVlItZFlUclZvdE9rNUdMZ05tLXpGQ2tTVGJ0X3hoVkdUVzFXdENyMGs0ZXNlMkZQcHBSMGUxRkR4VGRiS3FGVkJjOXBMWXloNU9LS1ZsZjVOeV94dDZaVWRMMG50bkJ6cjhMRHZpVVRPVi02cG5jSmFiUGNFZ3lFTHladTBPeXBFQ3BSZElubGgwVE9NbHJEOWJpZEFqN3VlV0xVYm9OZERCeEQ2X0FSZDBqTnc1ejNlc09fbXZIZ1VTWElLaEpoNFhzU3VZSDBsMkk?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "Le Pays Roannais",
+    "titre": "Charlieu : la Fondation du patrimoine soutient la restauration de l'abbaye bénédictine",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Fri, 20 Nov 2026 04:58:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORkhSejBsZWJvejZHQ3BqdDJFTTdwWUpERS1DQ3doSDZQcTBibjV3cVZjbnhwVHAxYXdVQWRsd052WERyaHo5LVVvTGtPXzBrS2tUZHFMNkN4NXZTOXk5cHBXbGRDV3ZiYjc3dU1yOXRkRWl5dE9Zbm1Gb3F6cmo1aU1rU0RTYWpROVFmMUFNUWlLNlRFeWdBOTd6N1E3M2JOTi16MUs3YURTWDhfQ24taFBWcmtHUWhVNEUwM0lodF9nQWZJTV9JS0luQ3FHVW9kdUwzWkkzbw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "eunewsletter.eu",
+    "titre": "Votre UE – Vos projets en Irlande : protéger les écosystèmes marins",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 19 Nov 2026 23:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYS1Ob3lzZHJsMnRSZ2RSblFWMEc0ZzdNLUZpZmpTVzNXRG1ZcnJRVUZSclpnU1kxdV9xenRjeDhuSzYyMk12QWp2SkdidEJhUmQ3OE1MRWRNR09yaEoweDBjZFVvdC1nNnNreXYxemhPejJIOHJzb0ZneTRZREZjWVRHeDFxNlBraWJIR09qV0daZ00?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "NextPlz",
+    "titre": "Carrefour s'inspire d'Ikea et prépare un nouveau concept de restauration rapide, voici ce qui attend les clients",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sat, 21 Nov 2026 17:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSk9rZXBseHAtLUFzRVFZcF9OdHZJWHVadzNhdzVKcmw4OUpGT3FPZHEwZ3U1T1J3NXozbGdBbmJBZUZZREJkWmY4S1oycFhPbExzM2pLRmZIaFJrOWFZT3FKdEsxZFBQNnpsTjV4cnk4UnNnbEY5blBpTTB6VTVhamQyUVlvYUhyZjlKcHlWT3AzUnBwdlR4bUdLTGZmMl9vN0Q3MzZlbVNIbWZ1a2tvOVRXUjJUcGNIYXBSNFlYZGtpMWYyWHNOOUl1ZHpLVEhUMDl3LWVndFVBMzIwR1MyZm5fRQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "FR",
+    "source": "Noticias Ambientales",
+    "titre": "Un homme a planté des arbres pendant des décennies et a transformé une île érodée de l’Inde en une forêt",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 11:06:02 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWVpNT0JMem0yTlFUY0NXdlNrLTVYTU1JRmFoYUJCUkRPaXhoenVDc2h6Y08tWGFNMlE4MFd1OUh4VEFueUcwRlY5M3BTd3ZGWV9wekFfQmZsYjZ5MXhkVWVLbzZ3ZlpfUmo0bXNRUThYQTQ2RXZjaDZHTjFnVFNzVXdSaFV3Wkg4NkV3VVJ6Q29VemEwaHdYLVhqdzF3cG5PN1lkeDlTMVh1TWtNY0daQmpsYkxFQnZkZEw5MUpSbmRZM1hUUEFHRHNITDREX2VQVUJMaHlzb0l5MzJmQjY1SE1kR2V0cm830gHuAUFVX3lxTFBTZ04zcDNBVHh4dVVpUS1oY281a1lqQUxGTW5VSWZoY1pQa3ZrRG8xLXlpUGhxVU0xWHpqSXdPd0NxUjJMZ1Bzamc3VXFMTEkwbXJRVjRNTGVFR0FWMm9Vdnh3MElBaTd4YkpzNXdrQU1KS21lX3hOQjZ4Y3F0anROU0lxdmZZMWJLQnhTZ0tManFuOE5CbXFxVi16X0M0SXoxVnh0WEhLT3RXd2JUdDViNHY0VlVRaUtyd0ZnMnB2bXU2YUc3SFM1WTF3Z0tQWGdWZHowUUExZ0M2UUhkQ01DNUM4NjIwYnd5SmdmVWc?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "www.isprambiente.gov.it",
+    "titre": "The Nature Restoration Law and the National Nature Restoration Plan: Challenges and Opportunities for Italy",
+    "themes": [
+      "Réglementation et supervision",
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sat, 21 Nov 2026 19:05:37 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM21TQjRUelNFdTA1M3RuWUxjYW9TX1lJaWtkdzNSVk41SVl6dlpCM3NXVTUyZHhJampWa0xLdFdfRHJjY1Uyc01pRGFBTXI2eXNkU3FnQldBR2Z0aG93Wkp3cjRSY244QkRqSnBfNEIyM1dwcDNGajNidGd2YkFZc0MwQlBFU0dTQnJPdU1ENHRvMlF1dzNUQjdyUnVyelhMVGVJRGpiVE5jeVZMb2ZyNEZxQUJPbDUtMzVJSF9hbW5TTG9sek00VmRqb0I5dWxqOVdsalc2VEd1ajFUZmp3?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "edie",
+    "titre": "EU strikes deal on new ‘sustainable’ and ‘transition’ fund labels for SFDR",
+    "themes": [
+      "Réglementation et supervision",
+      "Instruments et marchés"
+    ],
+    "date_publication": "Fri, 20 Nov 2026 18:42:01 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWNYRmVrZ192TU1vUWhGcy1QaG91dEhzUjRCa3g3cnVTaHhtb3JqLTZULWJqeXBibGZpTXBBZ2otaTFvcjRPTWJUVm9STDVZRl9KTWRXZmF1MFF4V0pIYTBUVDdfSmktZURVNGNlcWJwdkZGUGg2VmM4a3hwM2NsaElXWnpOQ0VrczIxdzNTb2V0VXE1VU9iUmt30gGmAUFVX3lxTE5RRE4wRUJjZzI1WXYzZEZVWGQzZS1tOG92cTdBTjgxQjlmR0wwR3cwSW9oNDQ2Q3hGSzFoQ01paGxEbHdmMHQtNnloaTZSYTQ0UXVTeEtBV0dsMXJoSFM4bktEbVNNNlRCQzk1c0s3aUJVYmVDZDlNd25tSTRncGxyMXZDZHZiXzNFeXo4TDBvNm9HamNMLW5POWYyZmkxM0VTeENKU2c?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "CFJC Today Kamloops",
+    "titre": "Area G director Melnychuk re-elected as CSRD Board Chair",
+    "themes": [
+      "Reporting et standards"
+    ],
+    "date_publication": "Sat, 21 Nov 2026 21:18:15 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHp0YXZ4aUQ0eDkxb0RkbmtPOFVOeWNsOVNTRkQtTVE0c1JfN282elNGY0R2Y05JanB4Yk15MkpOQ2dnQWx2eVBhTVFQZVRNVkhkakE0V2QwdUs1YUVBLUxPYm5QY3kwblRhMDg0b2hKV2Z4RTZqM2V2eVd6aWtGeGo4ckpmUQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "Traders Union",
+    "titre": "Philippines expands blue economy partnership with UK fund",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 13:41:32 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDdJY0FYazVieUFZVGNsNW9OV0htZ0RhVWxwNzVpbGQ1Z1NpQTl3U0hFZ09KYkpkejNNRVlaWHFRcmtyYjVIam5RTnJTb3oyWUc0c2xCWkNkTkR6T3dheXdGdWEwc3NrX0ZDMTJzTl96b256U3FBWnhMSF9vb3pQMHR0NmFJQzNtajlqVm5iRk9RMjZLdmtiTWpnZ2tTVERj?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "BusinessWorld Online",
+    "titre": "UK’s Blue Planet Fund supports PHL blue economy programs",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 13:29:41 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFo2WHhlYXQzbDAyNFh3dkEyRDRUa1pUcHpITFM4NXBlcE1TbUNNbzNGRXZLbFQxRDItU09raEtjcnhMZnJWODV6eExBaHRibEdiR0oxa1Y0blJsWjc1ankzWGlnRUNQMGQyeXZCWFV3Q1NDUm45MFNZMV9rcHFMWlJybmpNRnVhT1E4Uk43TmZNZ3lTeUFqWUZOaHVsaU9EVEkzbkhzQlpfMFdSN3hUaldR?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "Billionaires.Africa",
+    "titre": "American billionaire Jeff Bezos' Earth Fund commits $100 million to Amazon rainforest",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 09:28:34 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaGlmTERWZVFPSGZNWlJUc2F0RWExbXVPZmVrWVRiTDI5Y2hEWWxxMnlXbGZFSW04RGo4NS0zRG1GbC1lbUlVeW9raGtkcVVWRWtHTHpLZ0NfUEZBaWRUc2Nzb0liZ1lDTW5YdlU3aXdWVkhzTlItc2VBMzRONlZVVXFndUU3QnJPcHY5bnloQWlPLVJwMnJpM3dzQlB2RUExZUJfN1MtSXlhVjFkVzN2SnE2Y2RFTkxJLWExMzNmVXAyQjN6aEE?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "Personal Care Insights",
+    "titre": "IFF opens Forest Lab to bridge biodiversity conservation and fragrance discovery.",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Fri, 20 Nov 2026 15:44:21 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1IyaVhFUDBsYWtxVTIxWkFneHFTOVRZTW1fUWN5OUh5d0lpeVVvQWRYazRvUk5SUEpYbm1TSXF4Zjl4Q3FHb3FsSE9PZ3lfeTRLT3QyM2F6UVNJSzQ5bkZGMVlXM0V3bTZiTDlELVh4TGl1Sy1ZQWY4WC00eDhuMTBuM20?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "TanzaniaInvest",
+    "titre": "EU Ambassadors to Visit Tanga for Green Growth and Blue Economy Talks",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 11:26:50 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFhteWRKNDVJUGF5OUtxUzU3dmFjeE1wN0lZWGViS1ZvNlNBd2laOHJ1WlN0azFsNEt0enYwSnhQUi1TVWdsYTB4bTJPalBOSEpsMElLTEJpVGZXSmthMzRzVl9fdUEycllNeGZHczU2TTl1WUpqMUdWVWp0eS1faGxmcGg?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "thecitizen.co.tz",
+    "titre": "Equity Bank expands into Lake Tanganyika’s blue economy",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 20 Nov 2026 09:30:02 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRU5IS0dfWkZ5MnFST0RBaW9UeVRYdEZBSkZUQjVYaDZuNHVzbHNRWkdkcnQtRlByaWp4LUZ6Y2VnYkJyOU9NUnhvbmJYNzlSLXl6Z3hzeF9hM0RCM09sX1RybjFIcml2VEtPSVZqbkxNM1lWa1pXVjE4ZzVlYlJPcVdwTkkzQnBBYWFoVERScVdvMXZlMk5YS3dxaS1PcHNVdGFkbV9mQ1dGQlNMTGlF?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "AIT LIVE",
+    "titre": "Blue Economy: African Countries Need To Invest Artisanal Fisheries Sector – Group",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sat, 21 Nov 2026 16:57:06 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWNhQ1RPMkE2c2syWU1SM3FqNlVpa2c3Nk9UQ0wxekJuOFlLeG1HN0VJcm5DXzA5U2h0b3RLdTlMZkxvbWRvTGtCeV9hRlN3SEdFTUZBa3lkZE9nX1NseFJnMFAzZ3I0TG5YY3pwOWdmVGRidFZ5M1htME56bXpHaGhHUS1kaHZFNVJGUFI2MVRDUk95cU1kOEJxMlk?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "AIT LIVE",
+    "titre": "Fubara Inspects Andoni Coastal Road to Boost Tourism and Blue Economy",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 19 Nov 2026 18:26:53 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlo1NFhrVkhKb092eUlZTk5UOURiX0F4U2dOMmdRZktaX0hkT1FFaDJ5VEVTZ2d1anhLVEx3T2R4SWZGb3ZBLUtrVDlOZnE4SHZtTklIdGMzNHl0ZkN5SkN4N1FoM3FhS2Y1WEt5M0FLaXVmTjdiSXgwYUZXblNDUDM2MEtVVVc3TVdQR2Z4TF8?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UE",
+    "source": "شبكة تواصل الإخبارية",
+    "titre": "Aqaba Blue Announces New Dates: March 17–20, 2027, Alongside the World Ocean Summit and Expo in Aqaba",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sat, 21 Nov 2026 14:47:06 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xeWJ5Sm1iSUdWQW1jSzVzUTlnd3NfZ25ySy1XWDVmU3BHMjZPVFAzX3dKMktWaW5yaGs0ZUFDeVhEMGNvdk1rNzJpZzQ2cnd6Ujk0?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UK",
+    "source": "Rewilding Europe",
+    "titre": "Helping nature-positive tourism take off in Bulgaria’s Rhodope Mountains",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 20 Nov 2026 11:45:56 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZVdxdENhVGJmc0xLYXFpV2JMVXNlb1BWRjJZcVJBV2hfQXItY3c2UGtUX0xrQS1LM3FhNk9PdXZ6QzhjSjk1dHZyTUVBTTlYNUFJTEpLRmNEVW5hcGFENFU3U3M2OWxUaHd1SDViLTdST1Q4MkhpODJwVXRORUpCOTNWNng4SDU4ZXNUSC1zc09DWGJfVDEyTWN4M2FJTG0zTVduMnB0OHY?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-11-22 14:40",
+    "pays": "UK",
+    "source": "Island.lk",
+    "titre": "ADB, CEPA urge natural capital accounting in development planning",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sun, 22 Nov 2026 00:26:47 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1VISGVqdUs2YXF6VklnY2pXR2dwaFFvd0lXdTdYemg2UHdIWWVqY2RuN2ZRUFpheXBFTnB2VkRRNl9WYjJnb0JkazlqU05hRmNlTUJfT1VJT2dnNERJQUlud2g4X2ZnNi0xR1RncDdGYnJtYVU1bWM2ckRjX3A0TzM1S1JGWEQ3ZFI0?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
   }
 ]
