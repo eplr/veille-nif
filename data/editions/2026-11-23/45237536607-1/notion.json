@@ -1,0 +1,1146 @@
+[
+  {
+    "object": "block",
+    "type": "heading_1",
+    "heading_1": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "L’essentiel de la semaine"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Édition du 23 novembre 2026"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Actualités du 16 au 22 novembre 2026"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Passer des idées à l’action pour flécher davantage de financements vers le vivant."
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "green"
+    }
+  },
+  {
+    "object": "block",
+    "type": "quote",
+    "quote": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "15 actualités retenues"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "green_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "quote",
+    "quote": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "15 sources citées"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "yellow_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "quote",
+    "quote": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "2 rencontres à l’agenda"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "blue_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "15 articles retenus parmi 216 publications datées repérées cette semaine. Les autres ressources restent dans la bibliothèque."
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Consulter la bibliothèque complète",
+            "link": {
+              "url": "https://seen-whitefish-f22.notion.site/3fa773b59fa48007b568dd6a1ef36a08?v=407773b59fa48116a012000c4ca02210"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "green_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_2",
+    "heading_2": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "À retenir cette semaine"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "green"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "American billionaire Jeff Bezos' Earth Fund commits $100 million to Amazon rainforest",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaGlmTERWZVFPSGZNWlJUc2F0RWExbXVPZmVrWVRiTDI5Y2hEWWxxMnlXbGZFSW04RGo4NS0zRG1GbC1lbUlVeW9raGtkcVVWRWtHTHpLZ0NfUEZBaWRUc2Nzb0liZ1lDTW5YdlU3aXdWVkhzTlItc2VBMzRONlZVVXFndUU3QnJPcHY5bnloQWlPLVJwMnJpM3dzQlB2RUExZUJfN1MtSXlhVjFkVzN2SnE2Y2RFTkxJLWExMzNmVXAyQjN6aEE?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Billionaires.Africa · 22/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Portugal to invest 500 ME annually to accelerate nature restoration",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObHZHdnN4Sk9xQ215X0k5em9hVFgwMXY1U1dRdXhpMEkzZmhXTVpBRXQ3d0tTTWFrS1EwXzRGb3k5TmNIZktZMkFhTXB4aWJiWWFhemd0Y1pWRG1rNlVDbGdDbF9peWZ4ZndENE0xeEJvUWdaenhucnZtSFEtNFpsZTRJNXhRN2d1aVRGNVBLMnFtTTB4aWhQV0JZNm5uREdnVVhxRklPWFhvSDdCUGVhd0dlNDJTZDJOT0NjeVg1N1g?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "The Portugal News · 21/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Blue Economy: African Countries Need To Invest Artisanal Fisheries Sector – Group",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWNhQ1RPMkE2c2syWU1SM3FqNlVpa2c3Nk9UQ0wxekJuOFlLeG1HN0VJcm5DXzA5U2h0b3RLdTlMZkxvbWRvTGtCeV9hRlN3SEdFTUZBa3lkZE9nX1NseFJnMFAzZ3I0TG5YY3pwOWdmVGRidFZ5M1htME56bXpHaGhHUS1kaHZFNVJGUFI2MVRDUk95cU1kOEJxMlk?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "AIT LIVE · 21/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "heading_2",
+    "heading_2": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Financement et marchés"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "purple_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Why finance ministries must invest in nature",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWlZCZThicnhIaS05YnlYVjZyMkZjZ19FN2VqU01rX1U4dVN4LVBORFJaQ1FwbFZJc2o5dDVpXzhVV2EwWlQxdm5pOXZOR09JNFhyaEFWbGtYeTZOT1B1Um5WUTFwdEgyTGdkeVRIUjlxUktKRTVSc0xwdi05cV90YlU5RFcxQ1owWUlSTEFyTnB1bFlVa01lN0hGVzF5V3JIOEFvTFBSeTJlNnJTMWlnZFZYLXotYWhxNldFcm1kakJpZWNIYzFOcmVoLW1zSmtwYXVaYnk0djRpdG5obTR5emdPRTBzaVlNRVFGOFp1VkhiUXQwVEIxeTdDRkx0bHJkUi1DMFRUMDM?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "World Wildlife Fund · 19/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Global Fund for Coral Reefs announces over $30m to protect reefs in 22 developing countries",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVURCRjJkQmktb2tjMXM4cHFOc0hDSGhXTGg3TGZ2azVxQ1MxYVhuSVNQV3gxeUJpOHZGcm1GaVlMMFNtTzY4QmtlMHRZRXlJbk5mZUl1dDlaRFB6S2xxbm42ZU1EX1YtQ0ZDRGpJdEhfTzV1OG9XMWoySk0tNE1QY2x5a1VCVWVUdy1iYzBZbG5zS0gxYmhXNktZbEhOZ25JZkw1RWU5cEs2M1FUcWZxY054WjRPTEFFaGVR?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "MyJoyOnline · 19/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Namibia launches fund to protect nature at COP31",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT3k4Z2FpbWNUMVJFc013TXY4M050b0R4MlF5b245NWpTQVFuNkMwcHR4V243QnpvZGtwZy1IMnU1NlNaTElQNzdWMWsxd2JTSldhR2JwZWo4Xy14SjdnVDBkNWRiMXAxcW9ScFdpWENncTNMczNqTng0b3AzZUpPTWhDQQ?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "The Namibian · 16/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Fresh wave of funding to protect coral reefs and boost resilience",
+            "link": {
+              "url": "https://www.gov.uk/government/news/fresh-wave-of-funding-to-protect-coral-reefs-and-boost-resilience"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Defra · 17/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Philippines expands blue economy partnership with UK fund",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDdJY0FYazVieUFZVGNsNW9OV0htZ0RhVWxwNzVpbGQ1Z1NpQTl3U0hFZ09KYkpkejNNRVlaWHFRcmtyYjVIam5RTnJTb3oyWUc0c2xCWkNkTkR6T3dheXdGdWEwc3NrX0ZDMTJzTl96b256U3FBWnhMSF9vb3pQMHR0NmFJQzNtajlqVm5iRk9RMjZLdmtiTWpnZ2tTVERj?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Traders Union · 22/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "UK’s Blue Planet Fund supports PHL blue economy programs",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFo2WHhlYXQzbDAyNFh3dkEyRDRUa1pUcHpITFM4NXBlcE1TbUNNbzNGRXZLbFQxRDItU09raEtjcnhMZnJWODV6eExBaHRibEdiR0oxa1Y0blJsWjc1ankzWGlnRUNQMGQyeXZCWFV3Q1NDUm45MFNZMV9rcHFMWlJybmpNRnVhT1E4Uk43TmZNZ3lTeUFqWUZOaHVsaU9EVEkzbkhzQlpfMFdSN3hUaldR?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "BusinessWorld Online · 22/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "ADB, CEPA urge natural capital accounting in development planning",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1VISGVqdUs2YXF6VklnY2pXR2dwaFFvd0lXdTdYemg2UHdIWWVqY2RuN2ZRUFpheXBFTnB2VkRRNl9WYjJnb0JkazlqU05hRmNlTUJfT1VJT2dnNERJQUlud2g4X2ZnNi0xR1RncDdGYnJtYVU1bWM2ckRjX3A0TzM1S1JGWEQ3ZFI0?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Island.lk · 22/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Ultimus Managers Trust - Karner Blue Biodiversity Impact Fund (KAIIX) Seasonal returns chart - Yahoo Finance",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jWDNldEhoTjI0SFVacDJsNE5GOHRXUVlrOHctbDRkc2hfb00zTEVWRldiZEcwNl81cDlpU1lIT1k4ekpLUk1HMnd4aEpkLUtpZDN5ZFYwcjdsb0I5dVd6bjVfQQ?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Yahoo Finance Singapore · 21/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Tipping the frontier of climate and nature investment",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBITGxma2xyNkZJcU5MUEdIV2dFZlZnR1pObnhTVDJIMmJaLTZzd2R4RWxuTnVUbGFxRFVWcmY4Mk1FbjlGc3RLemNnR0hCejFrNDBNVElSOXZsZ2FUUC1r?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Nature · 20/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Oyetola Woos Investors to Nigeria’s Untapped Blue Economy Opportunities &",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzBfSW5wNlp1U3VENXpwVWtBbXZDRjRuTFM4SXZXZFZwR0tYMGZYNUJzSjRmTWp2UllPVW9OZXh6a01XVjJIaUhhVUZ1bVpXQXlVVnNmVFMxMUFBZGZveG1zaWNyQjRhbGU1R3lVV1drSU5PMWJhbXBfU1V5OG9aZXMwSXpPcHVfU2NGNEdTRmRfNVM4X0J1aTlKN01MZ3FXb3NDMEV3?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Business Post Nigeria · 20/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Indonesia calls for more blue economy investment in Southeast Asia",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVGdIS0hEN1RCU0h6dExQMlFBbGxMem80SllrQjlKcHBfU1Bhbk5sMnRTcHpZY05oalJLZEhIdl9qU0haU2NKWmg3SWlVQnhsWFZjYi1DTVV6N040dTVJOElXYzZ1eGhmeGdyT0hKNFo0clFkaXk4bldJaWtId2NFa3VyRWJidXZweGtCZXZDa1AxQnBlS0FZY3hTU3J0LUd5Tms4V2FRWdIBrAFBVV95cUxNUjRQeTlIaUVTTTIyRmpqcW8wckNiWXBLaFZTbG13eDBGT2stRnFQeDFha1JzbWFMSDFOZnR4U09MRm1JZFVDc1JVYl9adl82cWdFRFo0RWp1WTk1d015NXdBbVZzRDl4S0h0bWZXYlBjd1pLNWF0eXptSWdpRDR6d1NWcUNaUDJKM0k4VDBBclpOX0NkaC1wMF9PS3N2cDV1bzZMSGhBUjVtOERP?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "ANTARA News · 20/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "heading_2",
+    "heading_2": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Science et génie écologique"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "green_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "UK-BI: Distribution of pollinating insects | Advisor to Government on Nature Conservation",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVG1YVTFwbUFkY2puenAyb0xMeGJEQzRxQk4ybktvUWhYb21BN2JvS2tReC0xWU9mVTAyT3ROa3FDRUFWdGNnbUdoVWNMN21hbU1YMWdYS0VpVF8yTmU5SVFEZUpmS2hhenJRQU40emp3ZHRwbUNlOW9WOW1DM184ZA?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "JNCC · 17/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "heading_2",
+    "heading_2": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Agenda – 60 prochains jours"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "blue_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "mer. 25 nov. 2026"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "blue"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Rewilding Knowledge : événement science–politique sur le règlement européen sur la restauration de la nature",
+            "link": {
+              "url": "https://rewriteproject.eu/events/19/rewilding-knowledge-science-policy-event"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Comet Louise, Bruxelles · présentiel"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "8–9 déc. 2026"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "blue"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Green Finance Research Advances 2026 (11e édition) : financer la résilience dans un monde en mutation",
+            "link": {
+              "url": "https://www.banque-france.fr/en/news/11th-green-finance-research-advances"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Auditorium de la Banque de France, Paris, et en ligne · hybride"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Explorer toutes les ressources de la bibliothèque",
+            "link": {
+              "url": "https://seen-whitefish-f22.notion.site/3fa773b59fa48007b568dd6a1ef36a08?v=407773b59fa48116a012000c4ca02210"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "toggle",
+    "toggle": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Sources et méthode"
+          },
+          "annotations": {
+            "color": "gray",
+            "bold": false
+          }
+        }
+      ],
+      "children": [
+        {
+          "object": "block",
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sélection automatique, non exhaustive : vérifiez la source avant de la citer. Publications à partir du 16/11/2026 à 00:00 UTC, jusqu’au 23/11/2026 à 00:00 UTC exclu. Dernière collecte prise en compte : 23/11/2026 à 18:24 UTC. Le classement privilégie les financements du vivant et les projets concrets, puis l’autorité de la source et la récence. Les annonces ne prouvent pas l’impact. Les dates absentes ou inexploitables sont exclues."
+                },
+                "annotations": {
+                  "color": "default",
+                  "bold": false
+                }
+              }
+            ],
+            "color": "gray"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Consulter les archives des éditions",
+            "link": {
+              "url": "https://github.com/eplr/veille-nif/tree/main/data/editions"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "blue"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "https://github.com/eplr/veille-nif",
+            "link": {
+              "url": "https://github.com/eplr/veille-nif"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "blue"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "© 2026 fidestra"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  }
+]
