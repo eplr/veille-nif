@@ -1,6 +1,8 @@
 """Contrôles de la planification GitHub, sans agent IA."""
 import pathlib
 import unittest
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 import yaml
 
@@ -21,8 +23,26 @@ class TestSchedule(unittest.TestCase):
             if "name" in step
         }
 
-    def test_collecte_quotidienne_hors_pic_a_six_heures_dix_sept_utc(self):
-        self.assertEqual(self.workflow["on"]["schedule"], [{"cron": "17 6 * * *"}])
+    def test_collecte_quotidienne_a_sept_heures_de_paris(self):
+        self.assertEqual(self.workflow["on"]["schedule"], [
+            {"cron": "0 7 * * *", "timezone": "Europe/Paris"},
+        ])
+
+    def test_horaire_paris_suit_les_changements_saisonniers(self):
+        schedule = self.workflow["on"]["schedule"][0]
+        minute, hour, *_ = schedule["cron"].split()
+        zone = ZoneInfo(schedule["timezone"])
+        for day, utc_hour in (
+            ("2026-12-07", 6), ("2027-03-22", 6), ("2027-03-29", 5),
+            ("2027-10-25", 5), ("2027-11-01", 6),
+        ):
+            with self.subTest(day=day):
+                local = datetime.fromisoformat(day).replace(
+                    hour=int(hour), minute=int(minute), tzinfo=zone,
+                )
+                self.assertEqual(local.weekday(), 0)
+                utc = local.astimezone(timezone.utc)
+                self.assertEqual((utc.hour, utc.minute), (utc_hour, 0))
 
     def test_controles_du_lundi_decales_de_la_collecte(self):
         controls = yaml.load(
