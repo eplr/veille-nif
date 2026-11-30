@@ -1,0 +1,1081 @@
+[
+  {
+    "object": "block",
+    "type": "heading_1",
+    "heading_1": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "L’essentiel de la semaine"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Édition du 30 novembre 2026"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Actualités du 23 au 29 novembre 2026"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Passer des idées à l’action pour flécher davantage de financements vers le vivant."
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "green"
+    }
+  },
+  {
+    "object": "block",
+    "type": "quote",
+    "quote": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "15 actualités retenues"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "green_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "quote",
+    "quote": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "15 sources citées"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "yellow_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "quote",
+    "quote": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "1 rencontres à l’agenda"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "blue_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "15 articles retenus parmi 229 publications datées repérées cette semaine. Les autres ressources restent dans la bibliothèque."
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Consulter la bibliothèque complète",
+            "link": {
+              "url": "https://seen-whitefish-f22.notion.site/3fa773b59fa48007b568dd6a1ef36a08?v=407773b59fa48116a012000c4ca02210"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "green_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_2",
+    "heading_2": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "À retenir cette semaine"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "green"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Ardian Raises Over $250 Million for Nature Based Solutions Fund",
+            "link": {
+              "url": "https://www.esgtoday.com/ardian-raises-over-250-million-for-nature-based-solutions-fund/"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "ESG Today · 23/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Nature funding gap raises concerns over Defra farming plans",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX3NJQWtvdWM1RG11MWlrbTdpbUtUNlIxTFdnNmVZRUgxa0NGYnU5c0Z1WFE0TXo1c0VMRFdwR1V4RmY0Q2Z2VVJ3R0NBb1ROQjJhVUFKQkFxOWlfNzhWSEZLZDhtSWdOMlo2NU1MTnRWV0h5bVJpdG5DMXpEV0MzM2pPNS1nX1JvaG91MEJrOEFENzZi?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Farmers Weekly · 27/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Signed guitar to raise funds for Rothbury Estate nature restoration",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1FrSDRyQy1JUGs2a1Y3T3AzaHR2NHk2S1VXZVNlQ2J5Q3hFWWpsNmhlcGhnZzBlZnBET3VNZlJlQksyZmk4TTNmZFNZdHF5YXRVZ2dQOHd1TVNRQ3I4ZEw5WlZWSDBZSmNMVUVHZjhnTUZzZDR3VGhNUG1BakhjcTRPVWpUT2tJdHFQczRmOUVndjZUQURfNHlxWTJfOEZRWU43Z1g3b3MyWVJldEFjXw?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Water Magazine · 27/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "heading_2",
+    "heading_2": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Financement et marchés"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "purple_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "€20m fund announced as Ireland publishes draft Nature Restoration Plan",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXpfdWo0WHdIaERRS3ZqUEc3bWtJT25uUmVNeWFmQjdKS0N0SlI5clJteVlpUlRmWW15aU90UlNic2RNVGs2aldPVzFzbW14Y184VGEzbFI4cTh6QzNxTnVyeGRkdFltRGV6MG5GQU5iaDhwTHdnOExPM0ZNSjFaM3RhdUJhd2JhenNIdEJJM0YxWS1pdW1keHBRR0xDcDA?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Roscommon People · 25/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "France Valley nears first close for €200m European carbon and biodiversity fund",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVhfeVppSERaM18zMGtrSzliaTF3ZVd3Y1haakRWUWQ0dk5oaHZDQkY2N2d1RjJ1VmVaY1ZiUlpZd2E0eThUSXg2cmJsa1Z5eVEzVXBibm9xN1NCV0daUHJvYXBXOTZGbDJPYmFoN0xRMllLSnFwTklCT2Q2ckVvbEt2SEJnX3ZaUGFpWkdWQ0tndXBFVk1kaG11SEJ0c1lWUWw0MGFFVXJzZ0d6Q09MU0tLYVJCcWlUd2JOWHd5UXFTRUdYSHc?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "IPE Real Assets · 24/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Govt invests Sh20bn in fisheries and blue economy",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnBTN01qU0JBLWNNQ1Q4TXpCM256YjZiQ2E5cXcwb2tKYzJRLU5EcmtyZGIxcmVUTU15SzJtUVJHVkFncUQ0UzZlS3A4ZjZ4XzhJdnlvT1N1YXVyMGMxZ3VWN0Zad1VVNWs5OVo2b0dyM3FkZC1pN0ZFaU5BZGt1WnBR?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Sacco Review · 23/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Ex-Maldives President to deliver Keynote at 2nd Niger Delta Blue Economy Investment Summit",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRjNKQ0kyejVLbUJVbjFRcF9jNGVhWmtPRkVkZ2E3bnZrblE3eWtDN2lNSmZuQ2pkajNtYXFLeVllOTRQWFNkTzVGcGVqNEtydzJ5cEVnOXZXcUlyZV9OUTZiRGZ6OTdvX1I5eEJyZ0JONHV2a0pFNzhYXzFnUGxPOVVTSklvZjB0Q3VkT00yMTVaNnU4YTIyQWR2VlNYaWpxSG1lOXpWM09EZXZ3U2k5c3RudHI?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Daily Trust · 29/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "[Écosphère] Du solaire à la biodiversité, le pari de la finance durable",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWi1FS0VNNVl6d2k1OHgyVGZxbjZjbUZxNHNKc2xEdW1FOE9Qb2taV2g3V2VDSklEdEZpcHJ5RWxob1lMLVU3b3dYSlF4RGdqM0M2SXlvQnFrME1lOEN3NjAtMHNMc1BjMzJial9vekxkaURkdW9EbXhMQUNzRmU1WjhlUmlYM041S25qSzViWkVtUG8?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Defimedia · 29/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "L’Équateur subit près de 5 000 incendies de forêt en 2026 ; l’UE investit 2,4 millions dans la restauration écologique",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQODk1RTJ6WnhRVW54Ry0waUdENEpSS2taSDZuTjJ0emVPWDZ2cTlpOXBJUDU1Z1FtaXNyQWFqZDVXVEluYzNRbzhmb3pDTFpiV0UwNnFVemFMaFBzRlp1THRWQm1QS3BBa1VvOFBweUdXQ1p6Nm1zbWpnQ3dOWVY5ZlloaTk0ckduR1V5X3hrSnJFTERYeGNfa2V2cW5Nc0JhU1hGaWhZYU1kM1UzRVN1RXhSLVhsdWM5UGxadk9iYmlZbmxOUDdEOXRtdWNoaTZha2stX0lFc1ZQMDZvTGw1ZDVONWxVNDh3bnBVNUFaTU42a0tVMmfSAfsBQVVfeXFMUGJsTklJV182RWlXSGxMR1hUTXdJbHg4bG9URGdtdUhTZlZaVmVwQ1NRbUE4dy1wdkpaMHBlOHdoTG54M3NBVXdNOV9WVUFpTm5fOGN2dDZ4anl6ellQTzhULUVnQWhhTjdnZmZzZ2RpeGpoSlRwai1VTkZaRkUzNl81YTdnNG9RcjVpZktNMk1rTGtxU2lyaGY1S2ZSVTl1NDJ6NFpxTU8telZGbWxkVU1MaDM0TEg0UWtrSTJrRGZ6c2ctVXZNSUZEM3VBbG8yMS1DOFVjQTQtcWVqbjNWbEpzLTFSOUZLRGNLWUtvb0dudlg0YkNkLVE3MEE?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Noticias Ambientales · 27/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Odisha Bags Rs. 78.55 Lakh in Biodiversity Funds as Medicinal Plant Payouts Reach 28 States",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjZlFsNnFodDlXX2lDNDgtdXlVTzlSaGFZU1Z5QURCSlNZZFZCWFJxd3dBU1ppRHdlY2dHNXlqT3BETTBldzVaNjctemxTSjNWTUFMaG0tc08yQWNubVJTNk9DQ0VFcUU0b1luRDNHRENHdUk2MllxMHptWQ?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Pragativadi · 27/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Farmers demand funding certainty as watchdog flags nature investment gap",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVk1xYjBfN2NxTFF1ekNsakZSRV9KUXRRaUUxT1dpVjhXcXNoNlJWLUF2YmItM1R0UThMQVlCTlA0RHdRdkhUM25hS0NnSXFVRDJXZjA5WUxDZ3Jvak1nbjhJZHdia0JxV3pFMmRGeFBqaHdCcnU0akNaNlF4Y3JMbnFIeE1mY09MUWI0T1JtZlN4elRlc0hmRkZDbHdya0FxZlU4aHc0dkpxeVpMMVBNYkpOOTA?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "FarmingUK · 27/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Iran urges fair and inclusive financing for biodiversity conservation",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXFLSXRlaVdxdklBQzhUcVZ6RU5EMmxsdHFQcTl1Njk2M1BXOEZ2TnpBU2lzVTg0eUZIT1ZqYjQ2bTBqd21taFJrVG1NajhvVnhnUmFDeFNFMVpIYl9iMEhaNG5nLTIweEw5MWs5Q2hwWUlza0ZZWG5GMWtSTVNwLWlsLVRGODQ1and4X0tpOXhxeVhQVjB3RkhrZzRqN1YtYWQ2bjNfdDF1V0JaZnc?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Tehran Times · 27/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Aiyedatiwa harps on Value Addition, Blue Economy Investment at 2026 Ondo Agric Fair",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVlYc3VzRmdZMVhxMXRFV3JPUnIwTERucjB2anFSbjA0aWlMZTRPdUI5MFhGWXNzTEduQXcxaFVJbUtlcmhVbHQwQzBSSTlTYkpsT1UwbXd4cjRNSHE1OGVfYldrM29mSGxZU2RIdjRLR1pnN0tnMXV0UUtva0g5M2ZxMDZ5dUZlcExhTS1UV3NzZFVnM1Z3NXhrc25IZ0J0dWE4cUJwQUotTS1qaEdIUUR0VWljWTV6ZVZqVU9yUQ?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Precision News · 27/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "TUM set to receive Sh2bn AfDB funding for blue economy, engineering hub",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMElGTVdVM1ZrOHNueGRtQjVnSTMwX3BTTXkwUzRuemFXRzFiV2tLaVZvdDZFS3VmUTBZV1dkcmYxNkt3cmJEWnlHTnhEWFlERWd2cnl0bUVGbFRxVm16VGF2Z1VhY2xNWGdMS3BVbWhyRkdmNUstcEl5b1JYS0QwdlhCT0dvWjE5b3BpejNid2xZVXhOM1g0bjRXYklwME9SQWpjdDE1RGFKRmRhVFlhcDRoNUJHNElzTUlRTFF6Tmg?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "The Star, Kenya · 27/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "heading_2",
+    "heading_2": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Science et génie écologique"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "green_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Rock legends back Rothbury Estate nature restoration plans",
+            "link": {
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWkhPVDJiOURIMDFDR3hJMzVMU3VEUWFsN3dYMklEZWNBUENsMGd5c29VSFFGWnVuOEZ4bHFtaGxQRzJTbEtYc0QwVm9RMDhLdTNDMjRTa0NiZ1ZucTF1VW5GSmZFZTM5eHJZNnFrYXBQY2E2ZzhDUUtqZHBFUmpSV3FHWUFzWng2NWdTSjVCMzI?oc=5"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "BusinessGreen · 27/11"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "heading_2",
+    "heading_2": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Agenda – 60 prochains jours"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "blue_background"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "8–9 déc. 2026"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "blue"
+    }
+  },
+  {
+    "object": "block",
+    "type": "heading_3",
+    "heading_3": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Green Finance Research Advances 2026 (11e édition) : financer la résilience dans un monde en mutation",
+            "link": {
+              "url": "https://www.banque-france.fr/en/news/11th-green-finance-research-advances"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Auditorium de la Banque de France, Paris, et en ligne · hybride"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Explorer toutes les ressources de la bibliothèque",
+            "link": {
+              "url": "https://seen-whitefish-f22.notion.site/3fa773b59fa48007b568dd6a1ef36a08?v=407773b59fa48116a012000c4ca02210"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": true
+          }
+        }
+      ],
+      "color": "default"
+    }
+  },
+  {
+    "object": "block",
+    "type": "toggle",
+    "toggle": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Sources et méthode"
+          },
+          "annotations": {
+            "color": "gray",
+            "bold": false
+          }
+        }
+      ],
+      "children": [
+        {
+          "object": "block",
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "Sélection automatique, non exhaustive : vérifiez la source avant de la citer. Publications à partir du 23/11/2026 à 00:00 UTC, jusqu’au 30/11/2026 à 00:00 UTC exclu. Dernière collecte prise en compte : 30/11/2026 à 11:20 UTC. Le classement privilégie les financements du vivant et les projets concrets, puis l’autorité de la source et la récence. Les annonces ne prouvent pas l’impact. Les dates absentes ou inexploitables sont exclues."
+                },
+                "annotations": {
+                  "color": "default",
+                  "bold": false
+                }
+              }
+            ],
+            "color": "gray"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "object": "block",
+    "type": "divider",
+    "divider": {}
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "Consulter les archives des éditions",
+            "link": {
+              "url": "https://github.com/eplr/veille-nif/tree/main/data/editions"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "blue"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "https://github.com/eplr/veille-nif",
+            "link": {
+              "url": "https://github.com/eplr/veille-nif"
+            }
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "blue"
+    }
+  },
+  {
+    "object": "block",
+    "type": "paragraph",
+    "paragraph": {
+      "rich_text": [
+        {
+          "type": "text",
+          "text": {
+            "content": "© 2026 fidestra"
+          },
+          "annotations": {
+            "color": "default",
+            "bold": false
+          }
+        }
+      ],
+      "color": "gray"
+    }
+  }
+]
