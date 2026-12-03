@@ -82,6 +82,38 @@ class TestSchedule(unittest.TestCase):
         self.assertIn("/tmp/veille.html", preview["with"]["path"])
         self.assertIn("/tmp/notion-weekly.json", preview["with"]["path"])
 
+    def test_ecritures_notion_exigent_une_activation_explicite(self):
+        sync = self.steps["Synchroniser la bibliothèque Notion"]
+        weekly = self.steps["Actualiser la veille Notion hebdomadaire"]
+        self.assertEqual(
+            sync["if"],
+            "${{ always() && !cancelled() && steps.dependencies.outcome == 'success'"
+            " && inputs.dry_run != true && vars.NOTION_WRITES_ENABLED == 'true' }}",
+        )
+        self.assertEqual(
+            weekly["if"],
+            "${{ always() && !cancelled() && steps.collect.outcome == 'success'"
+            " && (inputs.dry_run == true || vars.NOTION_WRITES_ENABLED == 'true') }}",
+        )
+        self.assertIn('[ "$INPUT_DRY_RUN" = "true" ] && args+=(--dry-run)', weekly["run"])
+
+    def test_email_collecte_et_archivage_independants_de_notion(self):
+        for name in (
+            "Collecter les actualités",
+            "Composer et envoyer l’hebdomadaire",
+            "Actualiser les appels pour la bibliothèque",
+            "Archiver l’édition hebdomadaire",
+            "Enregistrer l'état et les livrables",
+        ):
+            with self.subTest(step=name):
+                condition = self.steps[name].get("if", "")
+                self.assertNotIn("NOTION_WRITES_ENABLED", condition)
+                self.assertNotIn("weekly_page", condition)
+        self.assertIn("--weekly", self.steps["Composer et envoyer l’hebdomadaire"]["run"])
+        names = list(self.steps)
+        self.assertLess(names.index("Composer et envoyer l’hebdomadaire"),
+                        names.index("Synchroniser la bibliothèque Notion"))
+
 
 if __name__ == "__main__":
     unittest.main()

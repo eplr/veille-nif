@@ -2,6 +2,7 @@ name: Collecte quotidienne et veille hebdomadaire Notion
 
 # Collecte quotidienne à 7 h Europe/Paris, sans appel à un modèle d’IA.
 # Page Notion hebdomadaire et email le lundi seulement.
+# Écritures Notion suspendues sauf si vars.NOTION_WRITES_ENABLED vaut 'true'.
 # GitHub et le traitement peuvent retarder l’envoi au-delà de 7 h.
 on:
   schedule:
@@ -133,7 +134,7 @@ jobs:
         run: .venv/bin/python src/calls_watch.py --snapshot
 
       - name: Synchroniser la bibliothèque Notion
-        if: ${{ always() && !cancelled() && steps.dependencies.outcome == 'success' && inputs.dry_run != true }}
+        if: ${{ always() && !cancelled() && steps.dependencies.outcome == 'success' && inputs.dry_run != true && vars.NOTION_WRITES_ENABLED == 'true' }}
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATA_SOURCE_ID: ${{ vars.NOTION_DATA_SOURCE_ID }}
@@ -141,7 +142,7 @@ jobs:
 
       - name: Actualiser la veille Notion hebdomadaire
         id: weekly_page
-        if: ${{ always() && !cancelled() && steps.collect.outcome == 'success' }}
+        if: ${{ always() && !cancelled() && steps.collect.outcome == 'success' && (inputs.dry_run == true || vars.NOTION_WRITES_ENABLED == 'true') }}
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATA_SOURCE_ID: ${{ vars.NOTION_DATA_SOURCE_ID }}

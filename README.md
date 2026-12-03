@@ -175,6 +175,10 @@ Dans les deux cas, vérifier les liens avant de citer une information.
 
 Le connecteur `src/notion_sync.py` synchronise les données publiques locales vers la base Notion, sans télécharger ses contributions privées dans le dépôt. Il utilise l’API Notion version `2026-03-11`, avec les identifiants de **source de données**, distincts des identifiants de base.
 
+**Écritures Notion suspendues par défaut dans GitHub Actions** : le quota de blocs gratuits de l’espace est épuisé. La synchronisation de la bibliothèque et la publication hebdomadaire sont ignorées tant que la variable Actions `NOTION_WRITES_ENABLED` ne vaut pas exactement `true`. L’absence de cette variable, ou la valeur `false`, désactive les écritures, même avec `publish_now` ou `refresh_cover`. La collecte quotidienne, l’email du lundi à partir de 7 h (heure de Paris), son archivage et les protections contre les doubles envois restent inchangés.
+
+Les aperçus `dry_run` continuent de composer la page localement sans écriture Notion. Lors d’un envoi réel avec Notion désactivé, l’archive conserve l’email disponible et indique `notion_outcome: skipped`, sans prétendre à une publication Notion. Pour réactiver les écritures après résolution du quota, définir `NOTION_WRITES_ENABLED=true` dans **Settings > Secrets and variables > Actions > Variables** ; remettre `false` pour les suspendre. Cette protection concerne le workflow : lancer directement un script Notion sans `--dry-run` peut toujours écrire.
+
 Configuration GitHub Actions :
 - secret `NOTION_TOKEN` : jeton de l’intégration interne autorisée sur la base ;
 - variable `NOTION_DATA_SOURCE_ID` : identifiant de la source de données qui contient les propriétés ;
