@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "type": "financement",
+    "titre": "Associations : un parcours gratuit et 100 % en ligne pour lancer votre transition écologique - Mouvement tilt",
+    "porteur": "Mouvement Tilt",
+    "resume": "Se transformer aujourd'hui, c'est se donner les moyens de traverser les chocs climatiques de demain. Et quand l'environnement et le social avancent ensemble, la transition devient plus juste. Vous avez envie d'agir et cherchez par où commencer ? Tilt'Envol est un parcours gratuit et 100 % en ...",
+    "publie_le": "2026-12-02",
+    "cloture": "2027-01-09",
+    "lien": "https://www.carenews.com/mouvement-tilt/appels-a-projet/associations-un-parcours-gratuit-et-100-en-ligne-pour-lancer-votre"
+  },
+  {
+    "type": "financement",
+    "titre": "Associations d'Auvergne-Rhône-Alpes : 7 mois pour bâtir votre stratégie de transition écologique, gratuitement - Mouvement tilt",
+    "porteur": "Mouvement Tilt",
+    "resume": "Et si votre association se préparait dès maintenant aux défis climatiques, en faisant de l'environnement et du social une cause commune ? Se transformer aujourd'hui, c'est se donner les moyens de traverser les chocs climatiques de demain. Tilt'Odyssée vous propose un parcours gratuit de 7 à 10 ...",
+    "publie_le": "2026-12-02",
+    "cloture": "2027-01-22",
+    "lien": "https://www.carenews.com/mouvement-tilt/appels-a-projet/associations-d-auvergne-rhone-alpes-7-mois-pour-batir-votre"
+  },
+  {
+    "type": "financement",
+    "titre": "Agir pour l'eau, la biodiversité et le patrimoine fluvial -",
+    "porteur": "",
+    "resume": "Sécheresses, tensions sur la ressource en eau, dégradation des milieux naturels, érosion de la biodiversité : les effets du changement climatique fragilisent nos territoires et leurs écosystèmes. Face à ces bouleversements, il est urgent d'agir et de soutenir les initiatives qui apportent des ...",
+    "publie_le": "2026-12-02",
+    "cloture": "2027-01-29",
+    "lien": "https://www.carenews.com/appels-a-projet/agir-pour-l-eau-la-biodiversite-et-le-patrimoine-fluvial"
+  }
+]
