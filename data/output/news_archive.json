@@ -19090,5 +19090,296 @@
     "autorite": "presse",
     "axe": null,
     "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "FR",
+    "source": "Le Bien Public",
+    "titre": "Norges-la-Ville. Les chasseurs font des chantiers de biodiversité",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sat, 05 Dec 2026 17:21:07 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNWxfN3dNV3pmTlJIYVFGb0pZZlBhdFFSeElTV3dXN2FERzFhYmxVNjNFeUJ4S1hUV1VGdDFOSjNRRTNrekJBV1lxVkg2WUZONDRGUnFTN3hGY3Zqd01mdTJ6NXY1UVViTzM5cC0yeTg2dmlJaHZVRGZaX1FMa0dIYkZoNjBKdXBISUw0RUNfdU5Ec1F1cHpFMjN0X3p0eVJhZE1GRw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "FR",
+    "source": "Cdurable.info",
+    "titre": "Julien Bagnard, directeur de Myral, s’engage pour la biodiversité au-delà de la décarbonation",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sat, 05 Dec 2026 14:35:19 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlJwRVZOS25WMVJwU2NwQ1NHOGVxZ2dpUE1iX3lEakVFTld6c2pyQk9YZWFwdWZSTG9aMjVrMThXUGVuMFUyYlR1TE1LcW56TnNQRXF6Vk04OWh2enhLaDhaR3NkNWtDTElWOVY2UFlfbkNSSUhpY3A4THc2MWdzdjFkNW5NeFN4VjVIVXVycU9FTDI0T2s2a3o2WUNCWmNoclh1SFpnVXRWS3Q2NXZZSXdvRQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "FR",
+    "source": "ici.fr",
+    "titre": "Au fond des mers et des océans : des richesses minérales très convoitées !",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Sun, 06 Dec 2026 06:40:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTmVjWkRJcmhHYkJZNVpmQ2pSblZxS2FNb1Y1OS10Uzcyb3diSGFyZ0RpZ2VLNnlKQWpEaFh6RHh6a1ZsSk1zaXkwcHR4N0hSUnlUVkxsV0xmaTE2X3pEVWZiTE9fN3oxN3dMOXc2X2VHckFPel9RN2JoTGhwaTBMZ1phOGF0aU5vRGtVTUhEdUp6SDZHRHY2SmN0NE1sdE5Ib0ZHMFBlQ1VjVVpPWVlEYkh0X2ZxVDNodHBN?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "FR",
+    "source": "L'Indépendant",
+    "titre": "À Conilhac-Corbières, un concert gospel et jazz pour soutenir la restauration de l’église",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sun, 06 Dec 2026 11:40:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTzZZNTlHSy02UlJrNW9vMHhuWW1TN1Z5dXNKaFpVMHBSVmZwaExCc2pLU0lFV1V6S3FUVEwza1k2SDZOdW1XdTRIN3QwV0QyWDhqam82TnJXTGlWMFI3Z01Selg4TENZcWZ2NE1abklIRkdDY1otck1TelRmanlKU3JQN1JFamFma3Q0OGc0dzFKeThJamJ1QnNqY1M0Zms5TFJEUnFwYkFLOFVaWElWazZsS2hNNGVaMWc3SXpYUFlDMGJ4c0xxS1Z4TmNRelkxTWtGVFRB?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "FR",
+    "source": "Le Dauphiné Libéré",
+    "titre": "Ville-sous-Anjou. La Fête des lumières marquera la fin des travaux de restauration de l’église",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sat, 05 Dec 2026 18:06:24 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeFVlVG00RndPX2UwanN4WEl2czFFd1JkWHZwcFdwRFJvazBRLWloUDJzeWlJTWUwT3JzZUVsMm00emluVVptazBBc1VyS21yZUJ2NHN5NUpjSTFrcUR0eEsxREo0Unk4aGRJdnNIX19IY2lCX3RtelF3c3FxdW1lNmJPR3Nxc0dfaWhwRHdOanNCNmdwTFU4QnB6b29vaVNGT2tqd1JzbDZ5ZWxoZHNDQ2E0WlhfemZDUER3bnRtT0gtZ0pXczlkbmtn?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "FR",
+    "source": "Defimedia",
+    "titre": "Comment les Seychelles ont transformé leur dette en bouclier pour l’océan",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sun, 06 Dec 2026 06:59:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVVldkd0LWJZZUU0YjZyUExlajFQRUUyTUNuTzhWcnRQVWZkUHAyb2FYc08yWExhaUpSWUNzSHJJWVVyZXJsOXFkWHltUzd0eEZUamxhR1duZWMzVWIxbVYwRnZqTURQdGtGWEFnX0UzcHdIb2JRLWx1UVZJM2c2RHlfRkFMSFBzWDRNenBjblZjZHR6Mzk5c1E0bw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "FR",
+    "source": "big-n.fr",
+    "titre": "The Regreening sort en avance sur PC : le jeu de restauration écologique disponible dès maintenant",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sat, 05 Dec 2026 17:49:58 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QMGxILXhvRm8xemFKMWtuVjBWQWRCYWRkdktJOGJCdUhVZzlzckFaczJfekFoRnhVWWpuNngtdU04b0t5aUVuMjZZQzhQNEpEWXVDZnhERVRfTm1GYl9iY2JCbU13U09SaEtpZjJ2Qkx6RXRtQlNLb0NuMA?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "CFJC Today Kamloops",
+    "titre": "CSRD thanks mystery handyman for fixing park gate",
+    "themes": [
+      "Reporting et standards"
+    ],
+    "date_publication": "Sat, 05 Dec 2026 20:45:28 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYi1qcWhSRW5DMzRwYWJqUkZhVmF0a1hOZmZUalRUTjVGaTRMU3V6dllwZ3FoQW1IZUdTXzUyM1Q1M3pfU1JOaTB6dzAxTGRfOUNMY3RTd1haaEl2UEMxUi0wVUY4R1hYWmp5NTRtZVl1aEVFNHZwdUtDdkh2THdqRTFNcGoySmhucERj?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "The Express Tribune",
+    "titre": "Minister seeks investment in blue economy",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Sat, 05 Dec 2026 21:45:23 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZG9PNjdHbmQ5bXR2eURzZXdlWG9EVmdfd0x2Q0JQYk9jN0E1UjZNSlhUOTlTMVp2WlhmQnZucHNMNklYRW85TUZPT3diNmhpMlhOTW5fR1RIaWZnd2gyN1Zub0RIVUxWT3M3T293anJXckx0Z3BDcXRWeEdyZjRxd3lzd0_SAYwBQVVfeXFMUGhzdzFtcUNPSGFFQlJQV0l4N25Md1I2RzBGLUF1NXNJQjNWSUd4cVJLN1V2d0lrQndJbmJvZ3NvckdnY0pUT29hNUEtTjJtREZkVTZPVzUwbnprQVU4Q05yS05rQVlMeDhiSXZGU1hTdkJzUGE4d0l5Q2RKTF9XR2EzS2lQOGhCMWJud3M?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "Sustainability Magazine",
+    "titre": "Nestlé, Holcim and Danone Lead Top 10 Nature-Positive Firms",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sun, 06 Dec 2026 08:35:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZW1UMWtVSVNPbDAwRkU4RzlFSGZpMzRnT2VpcVNQSTJaS2R4dG5SR1hyR05hNnJmMjJfRzFKY3dScnVzU2ppWDBtc1dPaVJEM3ppd05aX0xXMFFGUDdtcXV3RG5oS0VpeFRIN0VOMXlCQ1gySTJwbWdUZ1g1NGhpSjFSbmh1SFQ2bUJCQy10WXBhWUlFY1JQQVhFQ1VVTHE1bHYyX2dFMlNzdHp0Q0NTTTAyTlI5VE9mLUljTQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "The Baltic Review",
+    "titre": "Lithuania Calls for Long-Term European Funding for Water Protection and Nature Recovery",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sun, 06 Dec 2026 05:15:01 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3hfQVVVbEhSTkNJVkpUMi05dTJMZ0ZLZFFsOUszRV9yYkQ4LVlpSjM4OXRIVWNLOWdCZnk0LXFfd0hocTFqZnFXbTdNZExzODFQUy1fT0R6S3k3bFJFMllxX3J5a3ZtVnZSQW4yMXdHd1dFYUtVdkNva0JITUcwa2ZFMnJUZFpsZm13dmx5UXVzeURD?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "Facebook",
+    "titre": "Wilfred Meijonge, a community member in Laikipia County, highlights the importance of integrating scientific research with indigenous knowledge in managing natural resources. Speaking during Mpala Discovery Day, he noted that research findings from Mpala Research Centre can help communities develop resilient approaches to natural resource management, mitigate environmental challenges and promote sustainable coexistence between people and wildlife.",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sun, 06 Dec 2026 10:26:02 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTjhyNFZjNTlCRUpMbFktek9ReFZyb2g4UTNFd2VLUzIzOUI4SUhfaHZieWdEOFpXdkM2aTNGc01vUGhYMDV2LWxoSDhZNkVtRTY3VUlqbHF6dDV6YUdWcjFyV2FoU1l5U3dGbEJXRlhqM09aeE1Zd0V2YXFyMXgyM2M2RTRqX3NDeXdzcWNNNWV4M1Q4ODNRZjJZZGZRWWt1Rk5tRW9ZSTJnRWNHV1lXeThyTmJUYTJmZl9WZHhGTHQzRnE2akNUeGl5djIxeEZDUUtucDFMb0ZyRkpzYVBJ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "titre": "What to know about the world's largest wildlife crossing in Los Angeles County",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 03 Dec 2026 15:52:15 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2hjSE41ZjhuN0g2VE03emxwazBUZ3FCMUJNM0VOMzQ2MFZsNU1LX3VtN0h1UjBuTE9aNmdQTldmYjJ1VENhTWJKV1BCSFp5R3JXY1JXNmVyRUU1Vkd4U1h0T3FuMmtWbDgyc01tVFhZeDI5bjZBRnVVMEs3SHdaaFZaTUpQSHJDUU1TQ2xkNW04WTIyNndMRdIBngFBVV95cUxQcXBVYThhWFhqUTNXVDRaTVBrNFRHSXdQWTk3MUpzSlY3UmZyVTRrS2NvWnJJSjBoRGZGcDlaYmtlVmZDVWJzOUpac0VoVzdSX0c0aFdzUGxneXpKNHlaWVZwU3U0TVk2RkxYWnVVT1VCZXpKbjB6WHZTUnBFVVNqYkJMeTVoOUJSUVZFQXBGZU9EdXpObHFpOWp6a0RmUQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "California State Portal | CA.gov",
+    "titre": "California opens world’s largest wildlife crossing, delivering on Governor Newsom’s promise to build more, faster",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 03 Dec 2026 16:00:49 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM0tuak5IdWhXZ1loOWFYUkRETVkyRExfQ2NXT3R6V0E5TzExRWZ0RnNiaEY4bWg5Y0NrWlNRWHlYaEwxVFR3TUFHcXUtMVJ0Uk9nRlREU3JMNDN5aEl2NG12QnpFX1IwLTVlanl1Ty1NaWMxV1VkMjRIUkpiVmR2dzJncE5RcjY2Ry12UDdTNnYzVm5UR3V5b2ZVbnJ1enRfM184blh0N2k1aG94akFxUFBtb3o4WGpqb0F2ck5UVTNHcHM1dTYyZ0hoSVl5WmVVSVplNnQxM2ZOMEpQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "ANTARA News",
+    "titre": "Indonesia looks to turn Indian Ocean trade into industrial growth",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 04 Dec 2026 13:09:46 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ01ya3JHOHdCZUxuVVI0MEQxMHdsclJBX2pDNTM0bUROd2pqdmF6RzF1ZkZsRXowX1d0ZGk5RVUzT0lraDhiY2lxemJwSExNZXZfbk9ETGY5S3RzVTJadmZiclVEU1RjbUlPYkYtV2NBNmxhSF9LTzRWdk9YNTliOGJVYWlZTnpfNEpyem1idzdITU5vQzhVSTVLRmVLZ25XMFpoUDBR0gGrAUFVX3lxTFB5aTNMQ0xJSEh2T1JZcGltMVBrLUtHQ0xEMGVXam5WYVczdnZXZllCa01lZy15RUVSOFZRZFk4VXVVQjItdF9NWkpZNTdFVDJQbWNfcXNuWXJtaThRb29TNUs5YVFGS2pGLUNPcmRRbGtiTTVxbmRfMmdnLUpMek5EUXdpSXVFY1hMR2RaVHJwS0tCc3B3TGo1SVV6V1NqYWFkZ0ZpNWRpaVd0QQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "The News Pakistan",
+    "titre": "Minister calls for investment, skilled workforce to develop blue economy",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Sat, 05 Dec 2026 19:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWNhY0JzbW5pS0U4YnBoZVpONGpucW95dE5XUUhtd3NHWnNMbFlqVmw4VjA2azZkaFBGaXNjWnM0bFQzQ1F4TWlfbWs5SG5sNDZnT3VYOHFvekNuRjFXQ0c2Y2QwUWVNS0lJWkJLREszUHRGSmxNcmN1VEd1VGFVWU9rMjE0N3BobndZaGpKRUMxQ2haVWRaS0ZHU0Z5T1FvdXQwMGE4NVU0WVFK?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "Pkrevenue.com",
+    "titre": "Pakistan Seeks Investment to Boost Blue Economy",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Sat, 05 Dec 2026 23:32:43 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XclpWemtsUTFyakZILUl2aXpEekVwU2dfM3pVVERBb3FxbFhTMTlpZ084ejVUSzZ3LXFpeDVCSU94MDNXLUIwY2FVbHpQbFByeVlXT19kUTFnSVpXTTdka1J4VllheGFXcGhLZWRMSnMwdw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-06 14:49",
+    "pays": "UE",
+    "source": "RRI.co.id",
+    "titre": "Indonesia Ramps Up Regional Efforts to Safeguard Marine Biodiversity",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sat, 05 Dec 2026 04:42:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbzRyM056Vm1qMGV4UkpONjdMamx4YnctZ3RXV1EtUTlaQ2M0Z2theWlOcHdYVWdTaEpzMEhydnpSNHF1YndHcnRQZlg0VEktUzJNQ0ZidGxnaUFscy1nUlExU0hFbTdIM0M0cnhRTTAtTmkyS19ES2tLNGM1Y3ljNnJrUTV2YTJ1eG9oQUdLOXNRRDZ5OVd1QVB2SXBXcGlhT3R0UWdZUVF3VE1NQ2hzSm9GNzFaaDgzQVlPWnhTRQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
   }
 ]
