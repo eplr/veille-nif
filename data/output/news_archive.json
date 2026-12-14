@@ -23047,5 +23047,831 @@
     "autorite": "presse",
     "axe": null,
     "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Office français de la biodiversité",
+    "titre": "Une balade au cœur de la zone humide de Célac avec les agents de l’OFB dans le Morbihan",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 22:53:02 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnpQVVRJWEEyZ0tucGZ3RmhtTk9NRGFNWUlPTnpsVnpNdjJNcUVnSVhoRmR1ZkJvY3RNWlNfTVZYVE5rTjBRbVNyMzZ5eDRqZmxBLWs2elBid3NIYjVZZktMTXNUZFRnam56bTI3c01tZGNrWUpNM3Yxd3NiQ3pHYTlObVZVM0dDYzMyQ3NCN1g1R3ljQ19TSVh5SUhqcThmQnVyU0lacm45OGFJZFNUYWxsdHlRQQ?oc=5",
+    "canal": "site",
+    "source_id": "ofb",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "EFRAG",
+    "titre": "Save the Date: Nordic Outreach Event on EFRAG's Sustainability Reporting Agenda Consultation 2027–2029 l 14 January 2027",
+    "themes": [
+      "Reporting et standards"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 12:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmM4d2ROY1ljSFpMcXVFck50OWZhbFdMOE1KUkgxclotbjhGSW1Da1k2S0FLaTYtUDctLWZ4cFB2eUpnYmVEUkxEY3Q1OUo4ZHVYdTg5MkRXNEotbmNwaTRVMTFmYUdBSzNmN0J4bDRKNzMtdmN5azFVQUt0OWR5a0pxWUc1VzNPcFdJbzV4RVZqOGJBR1JRalpKZ0dxZW03NlhiaWxxMkxxVXJQeWZxNmRudmwwdkMzdHFXNE95a1c4WlBLWTZFaFBkbk11T1ViUlJUSEpxTlh1Tl9zY1ZjUg?oc=5",
+    "canal": "site",
+    "source_id": "efrag",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UK",
+    "source": "Defra",
+    "titre": "Plan a health and welfare review for cattle, pigs and sheep",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "2026-12-14T12:00:02Z",
+    "lien": "https://www.gov.uk/guidance/plan-an-animal-health-and-welfare-review",
+    "canal": "rss",
+    "source_id": "defra",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UK",
+    "source": "Defra",
+    "titre": "Plan an endemic disease follow-up for cattle, pigs and sheep",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "2026-12-14T12:00:02Z",
+    "lien": "https://www.gov.uk/guidance/plan-when-to-have-an-endemic-disease-follow-up",
+    "canal": "rss",
+    "source_id": "defra",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "INT",
+    "source": "Finance for Biodiversity Foundation",
+    "titre": "New Guide: Getting Started with Nature and Real Assets",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 19:19:44 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEJnOUlPVVhVOHhWY0N3WktwV0JoS3Q3dUM4N1pDbkIyQmFPUkNRVHZNRDlCeE5sUjZyYWlnbm9NdTkwc2tBVEwzNnZWVzZWLUJGT1RTaTI2M0ZtWklRQkdZRnVpZ05yY0FXdXk4MUE3MmNsWTduaXF0blNEMzFBSXY4OUdaZEN0OGVnSDRPanJvRVA3dnBVS3FXR0JycDA?oc=5",
+    "canal": "site",
+    "source_id": "ffb",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "INT",
+    "source": "IPBES",
+    "titre": "Third meeting to advance the summary for policymakers of the spatial planning and connectivity assessment",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 13:39:18 +0000",
+    "lien": "https://www.ipbes.net/events/third-meeting-advance-summary-policymakers-spatial-planning-and-connectivity-assessment",
+    "canal": "rss",
+    "source_id": "ipbes",
+    "autorite": "primaire",
+    "axe": "science",
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "INRAE",
+    "titre": "Les filets en vergers, une protection efficace aux effets limités sur la biodiversité",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 16:32:51 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTG80WGMwYVp4cDVBM3BkWVFzanVWNnZmMWhlVzFmUncwNVZ3UjhjQ3VBVi1pYTdsc09kUlR4T3VDSWRoS2ZfQVQ4WU9UbHBrVmk4ZHVQRnlHQWRkd2h1YnV6ZzloalZwOFJOckl3T1FxSFVvNkI0X3RtMzRLaTlZVUF0cUVKdU1JVy1nOXk4NDE5SWppUzhpR0RySmxmZ28?oc=5",
+    "canal": "site",
+    "source_id": "inrae",
+    "autorite": "primaire",
+    "axe": "science",
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "CNRS",
+    "titre": "Centre d'Ecologie Fonctionnelle et Evolutive - FRIEND Andrew",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 20:20:46 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KU3BjVkVfLTY0b0w0WG9SS3RqUk1JRmQ0LVlsbDF3VHZubDBjVUZTaGg5b1dOM0U5MG4zeTVOaGFtYjVMd3VibzlLTG1qdUM0Si0zTVB6bzlMdkZmVWtNLUREN2hFQ2lKUDdva0NXV1c5NG5wV2xRUlF0TVpjaDQ?oc=5",
+    "canal": "site",
+    "source_id": "cnrs",
+    "autorite": "primaire",
+    "axe": "science",
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Vert",
+    "titre": "En meeting à Lyon, David Lisnard martèle son hostilité aux normes et s’attaque à la protection de l’environnement",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 09:56:22 +0000",
+    "lien": "https://vert.eco/politique/en-meeting-a-lyon-david-lisnard-martele-son-hostilite-aux-normes-et-sattaque-a-la-protection-de-lenvironnement/",
+    "canal": "rss",
+    "source_id": "vert",
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Vert",
+    "titre": "«La France nous méprise» : dans les sondages, les Français d’outre-mer… n’existent pas",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 09:21:25 +0000",
+    "lien": "https://vert.eco/politique/la-france-nous-meprise-dans-les-sondages-les-francais-doutre-mer-nexistent-pas/",
+    "canal": "rss",
+    "source_id": "vert",
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Vert",
+    "titre": "Vert a épluché dix ans de sondages confidentiels du gouvernement : un long désert écologique",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 05:00:00 +0000",
+    "lien": "https://vert.eco/politique/vert-a-epluche-dix-ans-de-sondages-confidentiels-du-gouvernement-un-long-desert-ecologique/",
+    "canal": "rss",
+    "source_id": "vert",
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Unidivers",
+    "titre": "Forêts. La diversité des arbres ne suffit pas à garantir leur résilience",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 08:18:09 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFOWEtdVNJRmd4NlVfSlZ2WVh0cHduaHc1WFFmd3hQLXFCeHh2eDZ4Wk9PcjVSMGJzTXJ1MjB4U2N3UXFRSmRFYmhGSmYyVlNLeHpLSnZ1a0Z4OU5ZbUFiSnAxSjVzYV9NZFQwS0tUU0huLXg3bGc?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "新华网",
+    "titre": "(Multimédia) Chine : la biodiversité devient un moteur de développement au Yunnan",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 06:50:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rSjlhdmNsSUlpZ3czU1hDc2lmTzhTTk0yTHdoSF9hRUJKZmtSZEZRWnNhR3VMUm43dXNJdlczT0FMTVhjbnRqYTBDQ08tTzRubmFoSXg0QW1PSXpZR3RZbk9UbFA4SnB0WWNUYy1wdHdIUTJvXzZhN2tTaw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "African Manager",
+    "titre": "Ben Cheikh appelle le privé à investir dans les forêts",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 13:19:46 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY2Y2OVRxbV9KTDF6aTM3cEViR3loeHZHTFAtdVB6MkVaX3BwOUdNNkxhcmI1UTV3VTRmZ1lLTXIwcWJpV2xXaHpuYWFrTWlEOWdvWjg4aFU3U3g1U2NrRU1haV90OG9vU0w1cHRGOVpmRUFGWW8zS0VLZXVqRmZ4REMxbTJQZVBOcFVGV0FmeFlOWVR1N3RDSk1vVUhwM2w3Vkp6QjBqUQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "L'Économiste Maghrébin",
+    "titre": "Capital naturel : la Tunisie gagne 8,92 % entre 2010 et 2024, mais son indice de croissance verte recule",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 10:30:42 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkRlUlVjaV8yRmlmcWxROGtVZ3VFZU1YZEs0QVg2NnREUWNzbk03NXZuczJKT2piblJULWxwcW5kWTFSeXFNd25tX1QtWERzSUNuUkRRbnRUYkhLVGR0YjFjVGVVMnNTWTl6ZUpBUGVkTjk1bU9kdGNEVlZOTlJkQTRhNEVxc20yeXVOWmY5X0VSUGtabmtlLXotR3QxNmVmeVpwOHNiNnVBQ3pzemdfc0pBZ3l4eU5pTE1WbE5ZVjZqSVpwTjRPWWd1WFlVMWpCRkRVZmZ2RTd1TkptSmJrSA?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "webmanagercenter",
+    "titre": "Tunisie : le capital naturel progresse malgré le recul de la croissance verte",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 13:38:10 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1ZrMlByNkNQbW9nODM4UG40NFA1b2Nmeld0bG5LS3dtUVNLNFZWOU9Tc09HdFI3SDdXLVNMSnpzMHlhVlFyRmZtTTBEWU82UHU4Z0kzQVd6Z1dPd05XNGlBRjdoLUhCdzI5SlVybGMyaGtkU2F0WkJVZHN1YUxIY0NSbXpLTHhld0wwZXVGaEdIVVEtYW5ncS1Nc3ZlRVF5OWdwemNsWjdyWXp3aFJUQm42ay1STDZBRlFTQjM2LWZnZzJCSXc?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "LPO (Ligue pour la Protection des Oiseaux)",
+    "titre": "Picardie Nature, GON et LPO Hauts-de-France : signature d...",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 12:54:23 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQdGJVTk50U2FtdFl5b3g4QUVqMGdrTGl3Mnk3MlVaT3c4WE1kOVF3dGpZc0EyYXRXYUE0bS0wV1ZiSlBCbW5QZDRxVURxWkRuSDd5MGpULTE4R0JObDBmQTk2UTM2dGNPTzktY0VkdU1JempHV3R5OWpEa2JTTk53d0k3MXljREp3dk54OXpFNFQ5aUtPQy1QdG1KaXV3UHJ2cEFsdVNfbjR6bEY1a0FSNHB4WmR6a1JFU3pfZzVKdFV0RG4wc2RwRmNHeWVpa3VyZExydEV5bWluYzRQWGloTDVBdFZSVFdrU2xQeHBWWFRWb2Iyc05CX0NyVVJfalZEZWRRR0RucmxvaFpXbG1DbDB6VWdSN3BNWGhnNTVHUnFLa3VFSkhieDNRMF81ZURUbWh4Z3B6dG9WS24xLUU4amZkU3B6WkZwOEo2WWV4aDE?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "United Nations Development Programme",
+    "titre": "Allocution de Noëlla Richard à l'atelier national sur le financement de la biodiversité au Maroc",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 12:02:19 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdjY0aGQxQ0ExZnVYUXhWUFNJcmdXTW9mNlF2YmhKWjFwVWZDN01DMUZFTVBXc2ROT3c2bkpVY3RPYmdIdzVSdHVqbWdCNVBvWmFPWVdmUW9qS1ZocXR5SURJTnJPelVUdGJHWUE4YTl4em9wMkdrZVAzS1gtYmU5c0gxczlUajJjUkx5eXZmOXN4RzFudlJUTUI2cGZMdjBQRk5FSVQ1ZTR5UjVFeG8yWXU0QUl6Q0hCRDNnYmJhOEpoeHg4ZkJZa2YxcnlQVkU?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Libération",
+    "titre": "«Climat, biodiversité et humains sont intimement liés»",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 09:38:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWTZReWF4SmZ3WnY1ZTg3bTJGOFZDV0ttSFJKUy1sNXo2bUlOM201MVVnYTVha2FILWJlX2lJMlozTUlrSUpZWnpORDhraHlOclFLOXJNRERWR2E4YW14STFtOERIeTRCbEZmYjlCM2p5Ym5HUG1HeDUxeEp6X2RnY0VTbVdabWRrWkd1VmpJcU9aLW0xeDVjNzVfZlR0OEJyVVI0UVJtYXFOUzdtNWFNRFEtazcweDNuVXE1U1pR?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Le Bien Public",
+    "titre": "Beaune. Une conférence passionnée sur la restauration des livres anciens",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 13:31:41 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUVLVlBiMlhMOVRoVkltNzJYTG1GLUU5ODBQc0dzOUxfM0tPVkRnWGhSYzJ2Z1RtQm9GaEpsbHZsRkV1VHlMWDdmMV91enlEdENhUGY3MmpsYU10dUZJUmN4YXc4NkMwYmZMVkY4Y19XMjVCQzNkQk9JdWJmVXpXX01OQ3ZLd0NHZVlQbU1rX0ZIUkowc1ZVVkp2NGx4M2pFdkZNQlNlZjBoUVhfaFAwdk9pYUo1MUN2VVE?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "So Chasse",
+    "titre": "Biodiversité : 58 millions d’euros investis grâce aux chasseurs et à l’État",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 09:36:15 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR2Y5bzlfYzJVM0c3S1lMckNiRlI0Q21lNHUzMlJKTF9YZTd2aHE2QU1JdkZnVVQ1T29VcVROYzZOTW1uemdzVmU2TzFjdTNMa2pTaHNOZ0ZpeG9RQlQ0clVzS1FfX205bl9UaWQ4dkZPdHlSNThtWjkyQldxVFVvMDhmSHZnbHpCSVhwcDlWcHRhYWl5OVMwT2JnZXVmWTFVeWRxR3N0bW5tVmg5VEg5ZVF3ZnZMZGF1WGxuSG5oS2Q2REdza0ppRXYtZ0lkQQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "lamanchelibre.fr",
+    "titre": "Thue et Mue. La restauration de l'église, un projet à financer",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 15:06:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUnF2alJPWU5MMWxObWRVRUNRVk9OamhmZ2JxZ01KTGQzUVFqNWx2QzZnUlR2MjMyRDNIa21EZmNianNJY1M1dWhDYXVmZVh2eFRpSlRobmNaMVQtTFpUMEhobDhzbWxoWEhNZTVyRUtJOFpPU3RmYnlkUlV0anE3dUVhVjNtNW5yNmVlX1dXSEEtQWhYdWdQMFJ1a2NXUHVZNXdEeTMwbW9pQmM?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Revue économique de France",
+    "titre": "STEF signe un protocole d’accord pour entrer à 49 % au capital de QSL, logisticien de la restauration",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 06:46:11 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM25pejJCSUhBbHBOLVdrWFVCRndwekVXNmVvNW1Fb0pVRURVT29LcV9fdUNNcFdLd1RYbE5jcklZUGFSQlEzbVdKT1VkRU41a1dtRG83Yk9GU3d5ZGJyRHpKbG9IV2J4TDJ3dWxmVTdnZnQ4VTc0OHlNTEp4aGEwTm1NaDdxRXdJQ3JNam90bzVRNTVRNWhTOVRiSEFjQnA2WDRVMkRady1JU3ZhSWFZT3g0Y2hiV0ZfSHc?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "L'Est Républicain",
+    "titre": "concert haut en couleurs au profit de la restauration de l'orgue L'église Saint-Laurent de Bermont a accueilli, ce dimanche, une centaine de spectateurs venus partager un après-midi musical placé sous le signe de la convivialité et de la générosité. Organ",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sun, 13 Dec 2026 23:42:40 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNeENyNC1tRDdUN1k5cHQ1ZXp4TzFDYkV4NXNubjhaRDlWNWh1ck4zT05Sczd6S2VaT2NpQTVGMUhVV3pVTFY0TmlQSmZPSk5yU3d4LU5pd1UxRjAwWmlzLTF6MHR2dXgwS2x6NVpCa3lCT0ZWZkdpakRGa21LakpfdlhkNG5kYmdOXzZ1aDdNV1BhbVhvVnFPYUZ5SWZMb0ZjYjhtNVk1VVZfUTgxVFdWQ1hueEM2QUdkSnRreVNvRmF6S1kxeXQ2am13MUFKUDFyN1lvVDZMZk9uYjExNFNxU0VBQlZTZDYzaTVoYzNmS2ZVSS15c2YtdzZVYS00QlNZNmdXUjRJRVFHbFdpYWJ4RHFRcDZ3OElhMHgwZFA5T0Y3X3F4ai1RLUtERmF0VUNQYk90YzlfOEJydWFRUWdQT2c4Zl9HWXJBM0wzaXlaVFV1OXZTOEFIb3FuSXRSaWt0WWF4dGlPOTJoUExRZnBkbk5vNjRfX1FNZ0dGZ2pPaVlCMjRkaFNzNm9fRnR1dXNwYkdKNjZmMFdDbHV6WDFIUXlwdW9PYzhsMFVIVXdxT3NsX3JYT3A3NQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "rts.ch",
+    "titre": "Parc du Doubs : 11 mares créées pour préserver la biodiversité",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sun, 13 Dec 2026 09:37:14 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONUVscUZSYTlSQkg1Z0RJd1RwQm9OWnp5QzZnOXpEeDQxbjlGUGxQTXNyeVplanVvNEdUaDIzeTVjS3kwSFYtY1F0bm9QVFVYQmtCYWRhVDVRczlHcWJ6X0V5Qy1vVlByaE1lRjdwRzhPdm9NQXh6SkI4NjNpVmJOT3BMWGRwU0NnaXFLSnFKbEtPaUxyN2gyeUpJUTJkdUYzY3IzejJvRC1ZM29xbnRkbFpGb0FRNU1nNFVobjJqZ2cxdw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Abidjan.net News",
+    "titre": "Côte d’Ivoire : le PNUD accompagne un programme de préservation de la biodiversité dans 13 régions",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 14:18:25 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmF6UkR2UHhNUHJsTXRrb08xRVh6eWxPSDc0UGktNzVjcExYSTNnQjJNcWlucms1d3Y1R05qVWRkTno5QlFGX2FQNWhhU3VHdy1Zc0JOYlJ0b2JZMTMtQ294U2R5Wk9aOEYtanc3SFRzOXFDWmVFVGk0cGJ3Rkh2MEdMXzBpTExFVk5MSFdGSzl6Q2trZzBPcVItQlZlSTBFV3ZDdkpkalRFZEQ2VFFheElrdllyRXM0eTlBd0Vqd2hpX0U3U1ZHcEllX25uTzRIVHc?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Abidjan.net News",
+    "titre": "Environnement : le PIF 2 associe restauration forestière et développement économique des communautés",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 14:18:25 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZk1JdnEwb0lTeUtWWGtCV2thMWFEUDJCQWh0ckFkTHhFZ2ZoQXA3dm9QRDNLZzdkUDg1MGRuU2o2NEhVc2pNYnJCT2JfOGNWMGZ2MUJjQ1NQazlkR0tINU93dVc2UnZRelNsYXpzQ2l0Ui1vVFpuWXZiTXJ3V2xhMEZDSkxiczBaLTVEYW1SUVh6VXJlM0xGV0hJZ0xnT0ZCZVJxeS1ac096VDBVYVUzR1ltTlZQeHJpX2JEdWhnN1gycXNJNmZsZk9tT05nMVFYeExrQ1VR?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Foro3D",
+    "titre": "Le fonds de Rimanto Šulskis impulse la restauration de quatre stèles du cycle FAUNA à Kaunas",
+    "themes": [
+      "Instruments et marchés",
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 04:18:09 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFhHMkhwUmxpQXMtYWdkMWh0eXFkOThHeGhZM1BIM2NGdjdpRTNVZzY3OGJIcG10UFpsczdZYUQwNV9DQmszMWdxVDNqYmxmSFM2Q19qOXFLWDZtVXJEZFZfZHJsenotX0gxMUxzU3Y3T0hXOGZkbWZ2RlpNUEtMcXNzZnFaMXBZRWZ6clo5VS1fa3pjLUstT0xkM1I3d3dsWXlXZWhxUF9BLVo1aE4yTjhR?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "Foro3D",
+    "titre": "La Galerie Rudolf Schweitzer-Cumpăna rouvre à Pitești après sa restauration",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sun, 13 Dec 2026 22:05:32 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmphVm0xaXdPSmNnUDZwaG1UQ1BuRmp4U0RoY3dVaGpJcTUxZGdzWF95bmJKc19uRjQ5akhPX3pBWEZCaFRKNkhXamtsU2MyaTEza1VjVlJJVkhjTV81S2htVE1oYzdRSFdJdU9ZQnJpN3RZMjFvaU9RWDVDaERtZnNROGF3eUFkb3lNRFAwci05Z0pTZUhieU5zbzdGSTNreVRFMlFUVFEyeWVfNmdHUFJB?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "FR",
+    "source": "French.people.cn",
+    "titre": "Hainan : la biodiversité dans la baie de Danzhou favorisée par la restauration écologique de la mangrove",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 07:56:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hUEY1VTVZNk13czJyTEFnbVB1Ykh4YlBrUlhSQXJycGpVeEZJVVdOS0lsYzYySXp1ekhsWnJiUHZvdVR3a0ZCQzhLS0h5U3hIbXM0M3A1LUd2NGR2ZDhZdUp1WnRNMlZMT2otZTBtdzZZUUVP?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Proskauer Rose LLP",
+    "titre": "SFDR 2.0: What the Three New Categories Mean for Private Funds",
+    "themes": [
+      "Réglementation et supervision",
+      "Instruments et marchés"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 20:33:58 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGZYa0N4SDd5WWJPelA0S2tJMkVIajVJUExwRXNMY09hTm9ERm9ueUxpTDJZNl9PcEFVemxSSTZ5M1N6MG5LZENEOGxvbmkwY1cwUXZHaXNQWTBQd1hnQ1ZKSHdnQnZqdU5nM3JuN1FhcTlnM3dPZlFkUnJxOXRsWjlCVkYxdGZMSFFJbzNUd19sRjFVWXc?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "GOV.UK blogs",
+    "titre": "How Biodiversity Net Gain Is Helping Transform Landscapes in North Yorkshire",
+    "themes": [
+      "Solutions fondées sur la nature"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 16:43:21 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXhZRVlRR1NITDZwLWRqZ01rdTIzdVNtZlEwTzMtS3hNSVViRWQ0TEJhVnlFT25mUVE0a0h2V2FNeXltOEhQMlJCaGhBQV90WGlINjFDYkpkMHlCeUxyRWVrVl9LWW9RUFQ4eWxPMUJyR0tIaktSR1Y2WXMwWWFhSmNRMHhHcG1BamFxTE9pZ0ZLcWV5VUFJNGY3UHl0V3g1UzV5ME9WX3ZSNndtMzVDZE9zcE1TVXdqNGtnNlF5ZDU?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Maine.gov",
+    "titre": "Governor Mills Announces $7 Million in Federal Funding for Maine Projects to Strengthen Water, Rail, Workforce, Blue Economy, and Outdoor Recreation",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 18:36:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSm9jNEtmMjNmalJZMGI4d2ZTVnI2WDhvMnNmVzlKSENtSTJMR2RKUEZ0Y3FORjFjLWJjODRKaHVQM1VPUUZFZVdiTmtTeDNpaXEtbmZjb0t5djJkdHl6eWdndXJYZV8tQ0JLbXdET3l1NERZSUFCMV9DM0JqN1lFRThOZlZhYXFsZkQ2RXJQbExqcGJRbG0wVGZfWFd5ZWRHUUJVM2dIWWdNczQ3NTdHenFhM1poSVBndGF6d2wwc1c0NllfSmFz?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Daily News",
+    "titre": "Govt seeks private investment to bridge biodiversity funding gap",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 05:13:52 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLW85VWowd1FnUG9QWVpIVmt3S0tBbzZiNlVyWWNIbkQ5YmtERmljdXdUd185RTdRYkZfY3c4RUV5Q3J3clJNNnFKLU9TOC1RVHdvTU9CeXh2UGM4dG9wUC1CZEdWdHI4dnBSUVJMNHFkOERhWF81WUNCVzJiVGNzUWZEOEpiZTdDNGh2NjBKMkZVNHc?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Guyana Chronicle",
+    "titre": "New financing secured for biodiversity, housing infrastructure",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 15:53:25 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazA0UXNvX2E1TmY2eDdsWFR1Z1oyaHlyNTNUVFdvWFBZQW84eC0tY1huOGxtT0R4cGx4eC1wUjdlV2ZMd3I4YWFhYVhzU2llTWhJcVJQcTNnVXB4cE9PcVZ2anNUSDctSkFYNGtTOTdvNjZRaVJhdHJRVHoyN01OeFhFendnUkRpM1A3TG5aRTlEaWpQUTdQM1lFWnZ4Vm1MaEdR?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "https://ippmedia.co.tz/",
+    "titre": "Zanzibar launches digital system to track blue economy projects",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 09:08:42 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1JyTzZSZVBIekhJWEE3ODUwTEFuRlVaMUVYY0tjV2x1NndpU0Eta1Faa25OOS1TS0JwWGpXbFFub21PUWx0X1FtWEpMTTEyLUdUbWNoN3gzSTFTRVZvV003aFR4cmo4dmdMY05RUGp4QjdYck9kTVZQR1gxLXhsVS1PdmtxZ21WcE45MHVrVldXbDk0dWZxaDlDOEFMYUpaQVZVaHR2UWgxZ04tUGxINVFvWU1MaVlRNDFUQlhWQVZPaENWOTNad3VxRXk3akJZdk5OSXJLb0daUQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Nessma TV",
+    "titre": "Agriculture minister calls for investing in forest protection",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 10:32:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk1ETkZlMzJFcEMxTTdiSFVmRTZLWXlQRXpPeGwyYVpHX0pEYXE4a1hVZHNyTi1xd1d6el82dEotWFV5UzFjakdKUDM5T0gtTFVoQTYzUmFRRUNVc2ZhdWFxeFJpQVNGdk40UUk5SGpxVW1fdDBKaXZJOTN2eVZBeW9ya0pFZ1lpc0UyNE13T3BYMkRFUFgxQlRjX1lXUE0zOUVoYW85VXVfQdIBrwFBVV95cUxPOVR4SWlXMzVabHo5cmNBZzNsS1h0SXFyYjZKSGFPTWZHTGNja1U2Xy1tOGs3bUNiRTN0Q0JGY1kxTlg2cGxlRE9sOWs4STJ1VkFHVC1aM0E4c0hMaHdnZUt6ZC1TSWFGMDN6NW1OczZWRU1GdEh0S2Vza1ZVMHc4TlA1Zkk4Z2ppU0FTdDRELWI4SnJsb2c0NkNxcHhORFZiNVZLbm9QY1RTOHdWOTZ3?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Daily News",
+    "titre": "Digital system to track Blue Economy projects",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 04:32:56 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yTVRYLVZHNUo0X1RKNm14QlhxMk8xMm0zelB0Z1p4MG5wYWF1VkFOVEt4UnQ1b3FuLVdlanQxS25scXZ5eE9GSmMzXzlFV2VmRHVpeU1NU2Q1N09NT0U3WlE5b1RRUUJYeTUyclFWS3FqTUdPbW4wUmtB?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Radio Kerry",
+    "titre": "14 Kerry community groups to share €100,000 in funding for environmental enhancement and biodiversity projects",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 08:27:34 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNazlweG5PZGFXQWVta0lXNzQ0MjNhZnlPRnBnQnJpdW9hV3h6UW0xaHJLa0pCbkYxS2REdVE5R1NaRTgwQ2Z1b1B5MDI5YnNuMWNPQmlnbnFHSUtoNF9vN0pRak8xRjYwRk5TaWhNa2FOcTdGWkhQTmM2QU9UTWVocVlGNmhqWmVROGU3ZGtzUnZXNG9OR2V2QTNfRFBrTndkMWZ4SjhXM0szQU40OHBKQndmcmN1OVU0Tng5QWM1bU5iYVBSZWxSR2FfbGpqWEdNbTdPM3VnRWtCSVBVa0VtYw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Agri Investor",
+    "titre": "The forest fund that won’t invest in trees",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 02:00:41 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5heUVTVU01ZGZBWmExRnFmZjhwb2tYY0RRR3BCelNTNS14U1J4WllqYW9VUmM1SE1FbF9WR1YtcFpxQzVrR2JpMnpYYXUtSjdSTjBFTlpRQkZNbnVkS0diUjNVT3R4bm9WZjhtb244cEhjaTRzM3Z1dVVEcw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Agri Investor",
+    "titre": "J.P. Morgan Natural Capital on investing in nature: Managing for returns and resiliency",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 02:00:12 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakZDcXo0eXZGZDNpM1VyaDhZcDBTVlRBNHJ0UzRiNTh5ODdkWnFsY3psYmstTFlWdzZEM1A0Vzc0TmRiQ1ZfSWw5M2NOT2pOYmhNN01OTjRuN3V2djRxQ1gtZlVqQTZ3c0NFaXpiWm15UVVlQU9Dd1FUS2tmQU93eE1LZ2sxcEhGRTlwU1RSR1o2cGZkc3h1eFg3MTdCZWNINUctWkhhOEtEZ1F4TmcxdjV1d1NBZw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Noticias Ambientales",
+    "titre": "Countries allocate less than 1% of their scientific investment to study the oceans",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 16:12:56 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0hMZ1ltcUxYZ1lHUXN6aFlwczdKam1RZklUM21obGdrTlV2b3JmVVdvMDl4QlBLdE1TUzdCVnh4VTFaRm5abldmelUtTDJ2YU9DX054azdHVzVVYktvajJIUVVxTTVKT09CTEgzWUNBYk40Q1F1Mlo4d0pqeFdoVlpROE1XYVFMdk1wQjZ6SzFBbEhTUk5td0ZrRFRQTmVEczQ2eTF1d3RwRElCbHMtU1FYRnE5cGxHQTlOOG5qMNIBxAFBVV95cUxNUzRNbFUzVWpRdHFIYlpaOFl5bzZoSkxyY0FRamFnaDBlQzBWTWFGMDFuOEc1ZUk1ZFNhWTFULUo5Nk9tUzBMT05JcVpxZFdFUWo3eGlFVW0ybll6M3RSVElKQUwyVS1ESFJTYzVYOE1FbnBBNFRFTFNKaERwcVFKU091MmlDX18yUTl4Z3BBckxoeVM1eS1XVEZYUWlfRnM5RE9iY0gzdEpqY2JOZkw4NjZiZk5WRkxmei1HRDNISEdnRHhv?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Mexico Business News",
+    "titre": "Biodiversity Credits in Mexico: Promise Without a Market Yet",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 16:12:49 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOFNhakRYM1ZrUXVaT0VjYi1RMlBfWDlVZURJd3oxMTZLcHBPSE5nUVJpU2pTVG1Sa1FTNzZia2k2NkRSenFyanY5dm44S0hSUDZ1WDVXa3QzLXhocERVLXhucDd6TnY3UWFlNXdaVWlLcHNJSU5SaF9WYmhPcUF4dDJkN2pqSGdYeHc1WnppUlA5MmF3Rlpqb2p1M3J0cC04cjhNTA?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Press Information Bureau",
+    "titre": "National Zoological Park organises 25th Sunday Bird Walk and Veterinary Students’ Outreach Programme to promote Biodiversity Conservation and Environmental Awareness",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sun, 13 Dec 2026 15:41:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vbm9rbnB4N3RmTFFycEgxbEt0UFN6eG1qYkxSeXhhMHhUNWJuYkhKWl9vb0JleXJSRjJ0dlFndy15aFU5X2ZpblozeDh0ZWtuOHBLbGt4dW9ULVB4OHN1cy1hSjkzS0o3N2xpTEFRWEFnNEVIQ2ZKbk4yYnc?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Vanguard News",
+    "titre": "Eferebo seeks maritime sovereignty, urges coastal states to establish blue economy ministries",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 14:48:15 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGN3TlBONlZWQTZ5X2I2SUtpZmwwUjVGV0o4ekNNdng3cjZLNnd5a1BSWVEydkhMa05YRU8ySGZScnQxbWV4RXpLMGdwT2J5QUtwRGpjQXpMa2NiVU9WenhiVHdGQ2xsd0FoRTNkQjk3c2c3dTgyNDBCeU96UUpMUjZuSWY3VWlwSGpyRFdzdVVQdkJjamZqUnBnbzNtN3BDUENkMG9PRHU0Mk52M0pvR21FWE1KdUw3TlFKdWtwSEdmYzJOS3laeNIBzgFBVV95cUxOMnZCUkdWR1ZSd0tTWElpX2dUQXJNZTNudUkybk5Jb1A4YmtpV3I0d3B2aFhDaXVrbG1sSHk5anhlNTdlUGx5aG8tNklhZEN3R1FqS2xHbEpGVk5vR1NTLVM5UWd2NUVFR0ItUXk4VEdnZ3F0MkpoVnFLenZ6TnhzdEhCSXd1Tk0tWldVd1hBZ3B2MTJ3bjlsaXhhTUgyTHpFRmRFYW1WdW03MTBkbVl4cDNtcFNrXzVCamszelQ1bnl6MEZnZi1OSGE5SjhOUQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "Business News Nigeria",
+    "titre": "Blue Economy: South-South, South-East corridor could become West Africa's maritime hub - ABER",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 08:20:48 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHFXTEVvaXlNWkw0MmVHS0VXQVhLRk1VNHJiYmxRbl92SGxDdjUwMTNrMGRtUXJLU210X1lsZ2h5UVd4Q1lpYjdwek9yZTFiLWFSa1JBYnFjQWRTaC1kaFYzdFhkS25MRnp2VkJwclJuY2tPT1pOVlNoVm81a2o1VHBZR1RSVVJiRnpsY0NDU3RRZ05ZeHMwUjh5blMwd2ljN2NvSDA4ZVRCOFI0ZnpEOVhYcG0xdjRjVzdoS1B3M1VHQTQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "FlipItMoney",
+    "titre": "Conservation group buys 5,147 acres of Florida timberland for $16.3 million",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 21:53:16 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdWlHcGhEZXU2a2ZJQ0NieDFUWlVUa1J1QmNBV2oyWG9Cb1ltRkdxcEJvWlUwcWZBZXBCYkREQllfX3hoa3Etc09NVXhxTTRFRThjR0QyQllXVjc3S0wwVUhKRjl0RjhNSlZoN2htejRlNHowMnlIbnFpSFdNNFRMSWlYRmJ4a1lVbWpSODBnY3V4dF9Qa2ZtQk9OWnhyTDVt?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "DAILY TIMES Nigeria",
+    "titre": "Eferebo seeks maritime sovereignty, wants blue economy ministry in states",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 16:33:46 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHBHNlllSzBYN3V1WGdkTlJvLXpDbzhpdGktOTBueVJFbkxueGtjeU9ZUHIzX3RGTi1qc1pyYmZFWE5CRHQ4cjdwNUZlaGxsZVNMbUdyLTUydmdfam5aZC0yR3prVWRrd2pKY2tvSjEwRTQ4RFJ3ZXRkVEFPUkVYTFBrOS1lSzRUQmk2VFpPTmhiRjZ0alFBdi1jWWZXX2M?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "cedarnews.net",
+    "titre": "$7 Million in Federal Funding for Maine Projects to Strengthen Water, Rail, Workforce, Blue Economy, and Outdoor Recreation Announced by Governor Mills",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 18:48:46 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUU1jU05FRXJRY0VzdDJyQjd2c1FaYXhBR2dTXy1kV1M2dXZLbHBzZzJLYVNudW9GQXh3RENBaFdqUmU1TFhoS1FRbG1sVnJGZ2hIVVFNY3FCWVNNOS00UmhtcTZ5RzI4Tkg2NW9GcGN0SGhhLXhpcGgwSlF2US11YjA1UkJId2FlNFJCU2ZZOW9SNkVXMDhZ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UE",
+    "source": "New Telegraph",
+    "titre": "NIMENA Seeks Maritime Sovereignty, Blue Economy Ministry In Coastal States",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 11:19:14 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU0JsZy1PQW5hTEprRF9zdXlhWk04Y25WUU9FWXpSV0t4a0taVHVxangwbnd5SlpNdnh4TnY0MHQ1RFVlZnhESkltcXBYeWFqdkFxcnJRbEFIbmVkd25IZzVYZjhZUHdiVmM3bFVkVkFsOFNlajEzLUE5WEtaTDBsdnpuRjV6YUEwLUdlSWR2cl9ZWWQ4VEJET1N2RWdHdE52bTMw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-14 23:46",
+    "pays": "UK",
+    "source": "Your Gibraltar TV",
+    "titre": "Tourism Stakeholders Take Part In Nature Positive Tourism Workshop",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Mon, 14 Dec 2026 14:15:41 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYW5GWnBzeEFtcVU3aXRxejJmYjg3aTVCRnl2UndXcUFfcklvNGxVWklmaU9oUTNKUTF2TW5VU0ZJLXB3YzZwNWJhTWJIVlE3R2o2and4dnpJaGNtZGEzNkVVRTV1MlQtWDNJdEZNaFJzcEFjdUU2TG5qUkI2Sm9vZVJlT3N3VXdUQkRKUXN3ZEp3c2lWd2hZZEVIOWVDb1hud2tXcFdUcw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
   }
 ]
