@@ -26492,5 +26492,494 @@
     "autorite": "presse",
     "axe": null,
     "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "FR",
+    "source": "Office français de la biodiversité",
+    "titre": "Auvergne-Rhônes-Alpes Campagne 2026 aires éducatives phase 2 de l'OFB - projets retenus",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 17 Dec 2026 18:19:21 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQzVkUmhWS0xKTEhVMFhRT3JWeE5fLWNKWUw1OHA4NDVfaUo5R0NvMllMbXFxOWx6VVZSdnZXc1R6dUQtdUx6WDY4Q21EMmRYMHlYVWZqZnNPeUhRNk9SWWVUMDBLM1phczVxWDlRWTRuYlk4eVk2anBsVkdVcHYxdzU5V1NSVWprM2xzczZ5QlZoVEJMem5YZ1plSmY1RFk?oc=5",
+    "canal": "site",
+    "source_id": "ofb",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "EFRAG",
+    "titre": "Get Ready for Your 2026 Sustainability Reporting: Explore EFRAG’s State of Play Dashboard",
+    "themes": [
+      "Reporting et standards"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 12:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS1JJZDNJdFhPb3dTNHdMMGhfdUV0bHRYQTVXMGpsSjI0eVBFWkdDcjgzRnBfQ09fdlFlYVFaQTNyanQwWFN0ZVFUR3A3bV9OT1h4eW9yZmZ0MUFDUzQ1eVJTVlZOakxQVkVxUkV4M29xQXZYNHpSSTBPeEdFTkFZM2xZNmN3X2NsUU94UTlxNG5NeGtJblZyR3NZVHlfTlFpT0JFY0JDS1hyR19xNHVEc2pjeWpoYk5yU3JJc2VYTVdHU2ZQdVdpa1pWV0RaUXlS?oc=5",
+    "canal": "site",
+    "source_id": "efrag",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UK",
+    "source": "Defra",
+    "titre": "Research: Environmental Indicator Framework Theme D (Wildlife)",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "2026-12-18T14:42:06Z",
+    "lien": "https://www.gov.uk/government/publications/environmental-indicator-framework-theme-d-wildlife",
+    "canal": "rss",
+    "source_id": "defra",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UK",
+    "source": "Defra",
+    "titre": "Research: Data for Theme D: Wildlife",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "2026-12-18T14:41:56Z",
+    "lien": "https://www.gov.uk/government/publications/data-for-theme-d-wildlife",
+    "canal": "rss",
+    "source_id": "defra",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "FR",
+    "source": "INRAE",
+    "titre": "Forêts anciennes : une carte pour mieux protéger l’écosystème forestier français",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 17 Dec 2026 08:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmJocGNkYWtFb2lzMF8zeW9xdmZVdnVHZTMwc0hoWldiRDllVGNIeG01ekpaWWcwSEJYUzliREcyZXZ4ZTg1Y3pIbXRpazhkMVFyRWV4U09LdmdyeGlleUk4MmZiYjM2b1B0NGlheTFNSlFZS0lEVUk3aHFJSTdzT2VoRGdnMklodE43X0pGYVFQTTlpT1hVSkF0UkpDWi1zb2c?oc=5",
+    "canal": "site",
+    "source_id": "inrae",
+    "autorite": "primaire",
+    "axe": "science",
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "FR",
+    "source": "AEF Info",
+    "titre": "Reporting de durabilité : KPMG identifie six grandes tendances mondiales en 2026",
+    "themes": [
+      "Reporting et standards"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 11:46:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVpmVkZCODZrMWtIYW94WmxaZkdwNlFoNUItQU1SMzN4TTJJM3Qtb0pIbnpLRjRUNW5jVlBRZWVra0lJaG56dHE3OW5vcEZpRS1ZcHlLODZ3NHFhaU0wOG9GcmpFODZFSlNRZzlQdEFfWjRvcTJBNUV4d1V1eDRhSG54Y1ZiOW53dmFfcVZ5UWppNHpDN0tMTGRHOElUdnBIQ2ZWdHVKUTVlaF91NjJCbVhoYVZMYUU?oc=5",
+    "canal": "site",
+    "source_id": "aef-info",
+    "autorite": "presse",
+    "axe": null,
+    "acces": "abonnement"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "FR",
+    "source": "Option Finance",
+    "titre": "Le capital naturel, nouvel allié de la résilience forestière",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 15:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWnZDbk5MQ2s1aWdmNGZDTVdzS2R5UTd2OTdzQ2tLbHdlNVI0eFY0RUxRM2NiYThrLUludWZOM2RtMzI2WkIyTDhEWks4NFlkSWt5MTk3TWNSM2VtTG4weE1ra2o3cDVnLVFtS2pBUlhKaGJyNV95WW1CNHdPd1o3ZDB3OUpZWFp1TzJzaXdESXgxd2FJenFBS1ZlUW5mczNvWTR0cU1qbkRocy1rZEo0eXhR?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "FR",
+    "source": "United Nations Development Programme",
+    "titre": "Le Maroc lance l’élaboration de son Plan national de financement de la biodiversité",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 20:22:53 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0xDRDRmSUxfUVJfRlVsV29WZzY0WHhNVjdLV010ZTA5NnYxN3JoX3E1ZGxDVUF3VkFha0c0X1IyRXctZjJhYnFGVWNjTnR4LV9nWnNOYXBIOGd3UmhBQlZuUzRlWjREZG9XTmpvMVQ5OEpPNG5sLWtib3ZOcWFTZUxJdWJiUkRrY2RNV19ObkM4WmM3dnNMQjdvbUZTLTZPWmZGM1RyVDQ2VXJEM2xBV2RZV29Od0U1RXlBeHdrWC1BR2Vm?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "FR",
+    "source": "Les Echos",
+    "titre": "Ces 5-étoiles qui font le bien : quand l'hôtellerie devient un acteur de la préservation de la biodiversité",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 15:00:17 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQVZmVlFPR09MWmxfSFFETHFhUzVROW84ZmZLTWQ0Y0FtYWVmS0J5Z0FleXp3dl9CY05OSEE3ci1HS09rYVg3SFFuNjhvaG9wekNTaVd1NHVuSE1wQkNFNC1QRmdMejRvaF9VcXRoVWFmbk16TFpsSl8tSm5vZjhSZHFnRDRId3gwSVM2cWtkQk95NWxCc3pBZ1BfVzJ3ZDI4RkZ3MkdfaWY4bWlEWWpTWmFTa3k3akd1ZDNUZUIzRlBmNUhTeTBTZkZBaHl4OUxfU0FRNHEzQW9UUTAwUXloWkdqTjdpRXM?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "FR",
+    "source": "WWF",
+    "titre": "BLUE FORESTS : protéger les herbiers de posidonie",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 17 Dec 2026 21:08:11 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHgyREtlZTdEQnRVZ005MmVWWllOU1pmMDZkbUZkWEMwSDBwVXE3S293bGhDZE5yU2JwT20wTXZJMVdqVUFaNG1xakhnekNnZ1RsS3JrMDZvd2h0bUk2RmhzS29CNzhPcHpUY2xHemxrbUJGR1hRV3RLeGdpRmFHcjYxUHpwY1FGRUpNeUVfdndLa3VsU1I2MmgyVEpQNFhWUFlR?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "FR",
+    "source": "| Instituto Socioambiental",
+    "titre": "La proposition de Programme de restauration écologique autochtone (PIRE) défend les fondements culturels, politiques et spirituels de la récupération d'un million d'hectares | ISA",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 15:15:15 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ1hlbkdxVXlXT2FmQzdXRXhXTE9NdlliSVpJNGxscTdRazdYeXRXeVZ1T01JU1ZVeVBEREtZVUN1eEZnR0M5MjZWNzJBWlgyME52SWt3a1BnVGdYbjJZenBUSEtvWHBTNVh1NE9yZW1hb1BpeThEekFWMWgxcEh3TlQ0elQ4WlVwdTdmN19aZGp0eVk1azBKMG1VWGZqMnlxUnV5UzdQZ3ZlX3gtdmRzVjBLa0YtZzhzckxqTFBkbEZ6RVNybDRuQld4UjI3VzRlM1NYNlFIS0F5WUJaSmREWXNvY2t4RVBQdndUUkNkUEVVNWxiV0szMktB?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "CMS.law",
+    "titre": "SFDR 2.0: final compromise text agreed – what fund managers need to know",
+    "themes": [
+      "Réglementation et supervision",
+      "Instruments et marchés"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 14:27:53 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDNZbWdoRmJFOThJLTFiNG4wUnN1XzlFYmFORFZRUzNELU9GeFdMUHJZcGdvejBZUjZ1SXpIMGFSNUZZbDY0TnNDTy0xTFpMLThzUjVOM284V0lyNXo5b0UtM3FnOFlDNkRYb1E2LWV4SVgtUXZ1T3hOaXl6YWR4M082NU80aThFTFdhMFUzSXd5TVAwMTJpUmFOYkxGNHZpY25SbUxfUUY2Zw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Hogan Lovells Cadwalader",
+    "titre": "EU SFDR 2.0 – final version published but many questions remain",
+    "themes": [
+      "Réglementation et supervision"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 21:14:35 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXRtcXlKQWVTQTNObE5jWU00Q3psRENlVjJfS090WG1YcEFKTFJCUTNuWGVBazZIWG5fZ2t4b0JIZzc3RTZrUEZ2UXVzbER3NmhrQ1JXQXV2UWNaNU5wSGVKWi1hVlAwT19rRWpMRHVNUG41Q0RnSVQySG5uOFRRN1ZQdGFCaGV3MlZTSElhY1U0c1ZmREthS25PblY?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Legal 500",
+    "titre": "SFDR 2.0 Final Text: Five Points For Private Fund Managers",
+    "themes": [
+      "Réglementation et supervision",
+      "Instruments et marchés"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 21:47:02 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTzRHd0hXMk9wcUNYTlZKd2NLUEFNbEJsckdQR0lEOG5ualJtZ3NBLTRGTHNjd0ZxOHZoM2NndE9WU3VmeWNmU3puUkEzdUxDOFFRb1U4YUJGZDUzY2hZanRtVEtyY0ZtU3I2dnN2QmY0WGZVLXc0U3ZZa25MRFB4bmlpcUowWGVpM3Q4VnRPaGw0bkRfQUxoS2JTcTVuQVBaMTctelRzSlp2NFpqZXQzZGJFdUVZVzZCTUJqSVVGdVZTTlVsdm1JMw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Legal 500",
+    "titre": "SFDR 2.0: Final Compromise Text – Key Implications For Private Markets Sponsors",
+    "themes": [
+      "Réglementation et supervision"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 17:43:09 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeE9NNVpHSkF6VVI2YkJWVzAzNzVPVmxJWDBfS3RXZENOVnNVN1FORWR4NTh4cm16R1NVamRMQzNIWGVxa0Z0ZU8zbVFRYXEyTW1vMm9HWXBPVC1VUFZkU0Q2UVNQOE5QbjJ2dy1NOGliNERtWDdoRVBRYnNyZ29hM0U2S3hHSzBLS0RuSHdaSXVLbmtqSmZhSUlPeU53V2hwem5oT1pSb1ZZQ1I1VlBzNnZHQUkwLUFFTUlwUlJIUWlmVjN3Qmdva3ZlaUQteXpTYTlaclV2anlGUnZaa0k0Vnp5YVk3X1E?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Frequency News",
+    "titre": "CSRD Advances Solid Waste Management Plan",
+    "themes": [
+      "Reporting et standards"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 21:56:24 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWRYc2J0bzdXYlNvQXFJTzlmbzd3MXZVcTMwdkRmeFRZNVdVWXZKRHlLS0dwY1R0LVJWemdIdzBYeFoxZ3hEaXQ1WWpqbGFLeUFBN3NzcjBQcEFwbnBDZWRrenhSODFyS2FDVDQxUWFpUGZkcjNnSXUwTnRKWTlsNnNR?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Post Courier",
+    "titre": "Global Biodiversity Framework Fund Project workshop completed in Enga Province",
+    "themes": [
+      "Instruments et marchés",
+      "Cadre mondial et science"
+    ],
+    "date_publication": "Sat, 19 Dec 2026 01:53:09 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWtwdGFWNDczV2VVM1U3bEZsdlRFRHBUeks3MFA4Q1N3cFFqdGxWYl9oWEowMjMwTldtSXBNalk2NjZOQlFrc00xcWpia09hdG53NzA3a0lZazNRcUVNdHdhVXVtcDlWMXFuTnpydEs1Tnd1S0JnRl85MGxQVzNrbGxHUnFtV1Q2V0hNZVFSaDhacXNxUVo5LXNUSXZzZHo0WWN1LWNLaF9qWW5SaXRZ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Nilepost",
+    "titre": "ECOTRUST Calls for More Investment in Community-Led Landscape Restoration as it Celebrates 27 Years",
+    "themes": [
+      "Instruments et marchés",
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sat, 19 Dec 2026 06:46:57 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMDBJTmtCN2Y1aHZrZzFWZWRoUnIzdEhFeWRNal9NR3R1WnVHaXlYVW8xcnBVNHpZZzc1ckZQLWh2Q2RLTmpPM2FITGVCd0hMMlZ2UHdNcjZ6eEwxU0M1eUN4bFJvcTVvUlFQX3B2ZV9jbzlUVVdZeXlKdnBEX1NrMEJFR2hWZHFkeTRoNWkyTnJKazJGMUpUX0ZpdTBXVjNkT2g4R0IwWG0wUjZZY0R2SFFIdkJHY19wcTh4U190b0txa0s2NHdWemtJeW05ZWPSAdcBQVVfeXFMUG1BTlB6d2RvUFFCZ0d2dHlCZUlNOUVTRzRmMTJMdGZvTlducnk4R3V3d3NLc1ZjSndCU2U3Y1RMcjJtWjQwRkNFTGhJcVRoUEpaNkdZcTl3LXNjRFV5OTdhOFkzdU1rMGM3Z3hVSi0yVjNYbVZZNnROVFIxZHh5MXIwaTVNb0lXSnZfemh3U1NrRGpOdFladzROWVNEOVZ6dEdqWUpPck44dWM5N0x2Vm5Zb0NOU3VtcDZyR0p4TmE4SjFCVkdSc1d0WkRSS2tsbl9TaXdVNVE?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "The Baltic Review",
+    "titre": "Latvia backs national nature restoration plan through 2050",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sat, 19 Dec 2026 05:15:14 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGZaWWdrTWl2UlBzUlFhblhoaTNJbWxVSG95NTEtSW5hQzd3dDJ0R1JXQlYwMXUtUGhuMU9oV25BRms0Z2M1ajN2SkZINkpsVXQyN0tla3pWNGc0b3dEYlNWLXhmZXJXOVd5djRDbzhnUkNkbnNpNnlRcGRabDdwVS1uU3JmN00wcGlRVEdsNFRsRWkyanowWnUxYjhGUQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Investing News Network",
+    "titre": "Baseline Biodiversity Program commences at Mt Solitary",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 00:15:14 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3dwX2NCZVU5T3MxemYxOUc3UC1SemF1a09TaktwajVuRHNYclVGWFRYU1BCaVdTWVE3QkRNa3dpTHVxSkNGMmo5SVplVTA2ZS1KeHhKdFRObFFmeDQ3VzZ6NWstV3htb09BVkRjYmhuWGw1Rk53QXdkS2s0T3htN2JOdXZoTS1r?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "PML Daily",
+    "titre": "ECOTRUST seeks more investment in community-led restoration at 27",
+    "themes": [
+      "Instruments et marchés",
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 12:36:43 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM2FmaGVtcklocjNZV1NVRmxYSmUtaXNpUHMtX1Mwb0RnaVhDTjRxank4Z0JQVFN5TktVNFd2cW13Qk9neVg5bVctMnh4eFdQdEozTWhUalN4Q0FQalZoNkJEY2pDZnU2dkZ1VUdIZ2xxbEZOY1FuLW03YmN4eUQzOGthcHdwUV85MDNUVHhZSDhqVUQwWUkxczNPamlzTXlFQ3dZNmo5TQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Khmer Times",
+    "titre": "Sihanoukville kicks off 12th Sea Festival celebrating blue economy",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 13:26:47 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzhQSjNtbzdGQk1TMGREWDhlUnBkS2NGVk12N1R3SjJKTHdEZG13bW1FTDJHT29oYWRvc09yaE52Y2dzYlZtZE8zdjV2LWNYRlRCLVBXbVBZTzZmb2E2eEw3U3Q0dmRvX2EzRkdjbUZaLUppVEVyVkpLNDdDSDRUd0tVV1NBTnBpRjJZVDhXTUNGWGlMZllFWDdQTVpjTng4OWtFUWxmcTdlZw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Belize News and Opinion on www.breakingbelizenews.com",
+    "titre": "Belize launches project to protect Genetic Resources and promote fair sharing of Biodiversity benefits",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 14:52:56 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdXRyc2VuMVVCSmlvbnptTnJfeWJPbGE2Y2xHcGNYR040TXRrNlVuNWZ2ZWdOWGZralZySi1wMUZmZjJ6NzBOY1gwRmduX3BUeS1ubk1Fb0xObEJxRmRtTUpKdWdRWlhLcGlKNGxnb0k5OXUwMERxOWNhTXRZNE9yay1od1lsbWtqbk5kVzhxRnQ3bmVVdk9oZENucGo3M0ZaRFN1UFh2UXUwd3NqOGVrNVFnT3Z6YlNoUU5LbmZvaWY2RFIyVGZNV2JOSF9lT0FBcUN0MFN4dDFlT3FQQ3dsMGVDTQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Gulf News",
+    "titre": "More than 4,100 mangrove saplings planted in Ras Al Khaimah",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 08:28:49 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVo0RlRkY2FwcnA0MHJhaEZTNmFDa2JoRmR2Um43VFJGT0NwUVdhd0k4bHlUMk4wVTRucGxDV0dlWmJyUVVzalpUZTBQcjZqNkZuUEhaMTFOS0tJN1R0eXljRllNY2ZiR2V5ZVQ1dWE1aEVkQ21Jc1BsQjJvRUxHWWF1c1FhZl91c1JPSzZ0ZlNpVkJ0b3J4WFZZRzdGUjA1RDh3NnJuSW1lSlnSAb4BQVVfeXFMTTdtaU5FeThwV0w4RUNqb1hUZ0gzOWs1Um9zWmVCVzlnYjd0Q0s4ODV0QUQyOXo4SlVJVWRFZHlkSTM1WnFDTU5wM3U2d2JEbkN4OThmLXMxZ3lNemlhSHZDRDNOdUo1d2g0d1ByVWdQN3hmVjVpMlNZa091c3NzWG1BdjVhcndjc1Z6QTBjMWRpbVh4Z0pjajM3V3FrXzItWElwbFdyY1ZZVERBRV9CemE0U0tla0VkRFRGT3NrUQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "News Room Guyana",
+    "titre": "Brazil creates landmark Jaguar Wildlife Refuge",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Wed, 16 Dec 2026 20:04:04 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMzhLTmdVbnA2dW1QSFJZNVVUMjBVdVAzQ1VJaVFnVlhUWDA3QkRGX241UktwVzktdXdiVUQwMjBjTTkxUEoySVhyMXBuX083TmZWWDhNMGh2VnFxZHpiREZxWThWbkg4YWx2MEJIWFVUSjRGaWRVZUt0dE53dGFHdHZqUWo?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UE",
+    "source": "Caledon Citizen |",
+    "titre": "TPC Toronto Osprey Valley at donates $75,000 to Credit Valley Conservation Foundation",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Thu, 17 Dec 2026 19:28:45 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmoweEZHM3QxcklsRWhlUl8zdERfclYzbi1ZdHg0aDJiV1dXczNNMExGVGplOW9SOVMyc2RrX0VkOGlkTVYtSnlYVDBBejgteHFTaTAzTkhfY3pPWGkxM0NDZXVjV01BQVFycGowUGRGQUUwcnpTdHRpeklrQjR3TUwyemFoV0JIWHdHamtnTGZvWnpXbmIxamRxM2VKZEMzZkw0QmZMZzljeHl3el9vVQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UK",
+    "source": "International Accounting Bulletin",
+    "titre": "Making the invisible visible: why accountants are central to climate and nature decision‑making",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 08:03:01 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN3ZzZW9sX2ZiZVdIWnZkRzFmekVEZk1FZkx2QTNJOWRJaV9LallEeU1jLTZNYXZXM0JfSV9vWlQ0Rm0wdXBCNGEya1QzNUF5SXQtQUxWdW90Y2NPaWlITlZmZURBUUpISjdDVFFsLU9QR1UxYjd2ZVp5cEpNNWExcHlhOUVsUXFTS2Z4cmNYV3VxZ2Q5YktMcldLYU5QRUp2WjFqR3F0Y1NvTFg4ajRrTWs4X0tleDFYYkVtN0VqUktMSlNRSTBHT0RNa3lEb2c0Zy1rQnlMaExzQlh4OWJRb3JHa3F1QzQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UK",
+    "source": "Africa Sustainability Matters",
+    "titre": "Financing nature: Turning Africa’s climate adaptation needs into investment Opportunities",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 08:28:40 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTmFKeTlYQWliOEtIallJZ09QTXh2dW1uRVJUMFQwVmhlRDNFV2tVOFppV09EWjE5TnA3bFBBQUhGYmRodG5kdjZYUnNPelhZQ0ZKLTl0YVN2bGItajRmWXpEYk1XdzVoazh6T2VTekFLNFpPNzhPOWdfa05EX1R4TUdpOFV3WWFfYWVScjRXRW9uNm1UaFgwdXF4WUs4YncxZHpLWDhvZ09BSFlOMFFxYkRmSkpEY01nbkRIWHZuRnN1SHhMM0pB?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UK",
+    "source": "Africa.com",
+    "titre": "Ecobank Group Launches World First Nature Bond Mobilising Global Capital to Protect Africa’s Natural Ecosystems",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Sat, 19 Dec 2026 03:22:30 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW1ncWFXMm9kcV9GeTJhSWRZMEVVdUJoX1lVbDc4T0dtRVJTVTVXOHlaaURDX1VBZzlwZFV1YXEzMWtJNGNPWUJuSVp2S0tla2VHSFNSeTZHeVlzX1dTNEdFMGNERGZ5U3h1Z1JKNVVaZ1VadkVtMnZCM2lLeVJzcW42cEZwcFFwZzVEVDV1RW1VYWVjUW1wYktMOVpKV1FDd1JSRVlkZUQyQ2pEdlM4amgtN25PUVlwUTI3bHVfb2kxZXB6Z1ItMXBpVEJwU1RQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-19 11:11",
+    "pays": "UK",
+    "source": "Loughborough University",
+    "titre": "Loughborough University Partners with Leicestershire and Rutland Wildlife Trust",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 18 Dec 2026 14:07:05 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUGVycGZFRWt3dGtaMTZUWWY2U1F6ckNFR1VDUkpKTHNvdVdmaC1uY0cxaVpMQlJUMkttZGl5R0pXYTFTc0dldzl6TW9USWEzb3JXcHB1MkloZ3pBZXpxcXgtNzdyMklNTXlFQ3loZTBuRFJGaV9TU1RzRGhHSUZKS1RHU3pISWpJOWVlQTFLcGpNNURsdjFBRFplMmd6WE1rMmNWaw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
   }
 ]
