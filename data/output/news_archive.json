@@ -29397,5 +29397,280 @@
     "autorite": "presse",
     "axe": null,
     "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "FR",
+    "source": "Ministère de la Transition écologique",
+    "titre": "La forêt urbaine du complexe sportif de l'Ile de Puteaux",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 24 Dec 2026 12:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLUtLM1VFU083c25MMk02SUQxQ0FUeHNreDJuX18xSEdTWTJ3OUlxME8zak11ZTdMRTV0WjZJWkdlXzlCWDlDWUdtUUwwQUxteDk0SnN6RVRUdjNGeDBPWlVRak1jR19qZDVzYnpqTklDbXlNRVdFY0ltbm1Da1FCUlZjaDA0LTRYYWUzVjBRa2hYVUpwN0gzXzVISmtudU96UmlSTmYzTGFCdw?oc=5",
+    "canal": "site",
+    "source_id": "mtect",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "FR",
+    "source": "Vert",
+    "titre": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Fri, 25 Dec 2026 06:30:00 +0000",
+    "lien": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
+    "canal": "rss",
+    "source_id": "vert",
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "FR",
+    "source": "La Presse de Tunisie",
+    "titre": "Biodiversité et sécurité alimentaire : La Banque nationale de gènes et l'Observatoire du Sahara et du Sahel signent un mémorandum d'entente jusqu'en 2028",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 24 Dec 2026 13:13:29 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQWpuQnNWczdXckFmVE9sMTQyS1k3ZjU4Z1E4SzMxZDdfX2ZCWlMzbDZRajB5ZnR4b1ZHX3R5bmlkV2lnQ0I0NGFvdUV1bXZkcVlSSExiUkJyeW9OaG5KUnZUZVlQMHRrSUdqU1k4eVZWZ0F5Ry1QOURndWJOLVIxazNRampnd0sxWE85VlhkWVE5QkcxbWtUdHFqZFhaQ2dudVdPUTI2MEZCV3JLcUNQTVRXdDB6aUM3b1dJamlUcUhTeWlJVjNjc3BJUDZxbUdsLXBuT3V5anllTGlIUUtkbGIzSTZkMEdJa1I2OEIyNjZfenpKMnBFek9oVFVKSVdnMGo2cloxanp6WExaRzhQSUpR?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "FR",
+    "source": "Kyiv1",
+    "titre": "Restauration écologique des plans d'eau de Kyiv : résultats du nettoyage des produits pétroliers étudiés",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Thu, 24 Dec 2026 06:30:09 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWNBd1BUUDJCbm9SU1RSOW4zSDZMNXFMY0F5bjRjSXFaNmkzSTNmampZN2dkdHB5LVdFdHBHLWRtcVBmYndJeUM5QnpyQm9wN09BYkxQYXlpVndJQ0F2TmV6a0ppdEJnU3o3Q2tZNEN2NkU1Q1lXc21VWjBNSThZN2p6S2E5ZDYtRjlkeGFPRGswNW44aVQtdlUxQ0tCZy04bFVNVXFR?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "FR",
+    "source": "Infos Gabon",
+    "titre": "Gabon : Bac-Aviation, après les démolitions, la mangrove face au défi de la dépollution",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 24 Dec 2026 16:34:51 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnExQTRyVUVrYjNSWVNNMU1UN0FLd0pIanNGa0lZNk5EakZscnNNTlRCaDVTYjF4VnF2Ynp4OEcyZjY5UUpra1gtOElVN1lFQWk3dzdKYWxOeWtmZEwzeVNRTTA2RW1Ya1g3ZDZENXZHZFBQdkFKY2h0TmEtbDZ3OUV1eW5aZEtXYnpZY2lHd1ZoYi1Vdy0wdWs5NEk1bWRpeGJFUEdHTnllOVhEYlNJ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "Revelstoke Review",
+    "titre": "Public Information Meeting: 1750 Highway 23 South, Revelstoke, CSRD Electoral Area B",
+    "themes": [
+      "Reporting et standards"
+    ],
+    "date_publication": "Thu, 24 Dec 2026 15:16:01 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdEZPY25sRVFRSGYxM0FJcndKeXNldktYbWVrbU9PNXdkLUtTRE9nUFFOd0FxTG4zRkdfcGczQkNqWWtHQ1dXYjBLbXJld2M2VWY0bGcwT1IxT1RoeVF5cDJIYm1LRmdCTF9uREo1TzREMUJTcWY2c1NEVWc1R0xsUTdpMmVpc0IyRUZsNXZXTFlqUHh6WDV1R2RXUWU4dDh3dWsxWlJDRkFpcjZuaW5kWmk0UU5XcG56MGlSSFNYQQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "National Audubon Society",
+    "titre": "CAF Issues First Flyways Nature Bond for $50 Million, Pioneering a Science-based Approach to Biodiversity Finance",
+    "themes": [
+      "Reporting et standards",
+      "Instruments et marchés"
+    ],
+    "date_publication": "Tue, 22 Dec 2026 18:27:23 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaXBjNXZGUnotbk1pNnlzdlFVLU05cjZ1YjZ6eXY4aF83dHMtaml0NWRaUEd5NEphOUs2Rm1OaUc3Vkl6M2pEVDNJS2htY0tnTmJLS2hLTGJEV1gtUll0Z21CMTVWNWIxU3NuVUJwU1NBTEprVE1ZNFZyVGJUaHY2OWpnVy1uMUtrSy1UUXVQMnl4TWQwckR6dGFWc3NWU3pMT0JIcWtmeUQzQzE5cktCVk5kQkhXYTg?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "Uza.uz",
+    "titre": "Uzbekistan strengthens biodiversity conservation and rural livelihoods with equipment worth over UZS 1.2 billion",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Thu, 24 Dec 2026 11:40:48 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbUh2Qjd5WGMxeHBqbmlaVEhFMnhRZXo5Tkx6RlRQYl9zSVc0RXJnSU9DVnBLNnZra19Pb2E1X3o2MHVMWUZvUGpfZzhjV3FpMl9SY3ZSVlVKdy1iREdRR0g2YnlLX1liVUJhaUloVHY2cFdwX0FwMDVBRlNRMmVXWjJrMXdPZFkyYWpUTktBVkNnMy1IN003UGRFSzRsWnczOFhFUlpsVWI4YldHYllKYkpoalNIOHVXcWpVd3lVcnBSM2pBaEJqR2pXOFpuSENOQnY4TTBVSjViUQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "The Guardian",
+    "titre": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 24 Dec 2026 15:13:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaUFYOXlqRzY2N2hTalZaWGRUdU1fVC1NWERZX2dHckpOZWJ0VkVOVEJlYlZYRnYzSVFsNC1WS3hGamp5RHFCa3NTTjNjakZYVWtGdlZtVWNReE9ySVFWWGljTmduUXMyVk9qYnVFelpHcE11ZHFjTVFZNmk3dmtWRnBGYy1NTWtqQ1dpeGlPblliWVJpRW04ckVWaXRLc3J5MTgxSjVOZm5kSEk2VVpTeERLQVlDVVFNTExaV241V2ptbDE5bGdtUGdYamZOZ084OWRqMzFiMU0?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "Agri Investor",
+    "titre": "Year in review, 2026: Natural capital investors assemble",
+    "themes": [
+      "Instruments et marchés"
+    ],
+    "date_publication": "Wed, 23 Dec 2026 11:00:49 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDNBbmdWLUlPc1VDYkNNQl83TEtqX2lqYmVSOWpqMGRJTWdnTmlUcVJEbzhvN2xWTWliY1FFYno4OVVIS0ttN1YzNlVfd0ZlbnVhSVV6ckwxYTg2Nl83NzFtNW52QjZUQ3FjTkpuNk01RWFOa1lkT3VIVGpzT25lbWp5UDhsUQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "The Voice of Africa",
+    "titre": "Rwanda Targets $300 Million to Expand Mountain Gorilla Conservation and Support Local Communities",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Fri, 25 Dec 2026 03:38:29 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbENLVUxTOVZrVWZIbGFZd0V1Y1FRSER2T092NUxCX3RGR3M4X21vZjFzNFl2MmtTOEJDcmdTWG5xRXUxRHVwdnpyMWpETm9tcUgwRGJWUkxrQnlYRm91clVfeUxDcmxiQm1MSzQ0S3Y1Yjh2SjhWYzBUN0dPS1JVd3VfSzJVY29GbTZLOE8xTlV5SlU?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "Independent Observer",
+    "titre": "Achieves MBEc Degree, Nurmaria Sarosa Becomes Blue Economy Assessor",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 25 Dec 2026 00:48:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNlJ3TjhKNk5nQjZNZzdoZ2FEaTN4VzF3YndaeGpqVy1Qa1Y4UTRmRUExaDk2VEpXRnhIQ1ltdzk3RDJIZXFkbmQ4eDdRRFJsR251QXVlTy1mVFI0TF8tRHl4Mk82QjFTVF9vRWl1QTUzRm9aZXFBcU5tU082RVpfXzd0dlItV0w4TFZ0Z3F5SV96eE0?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "sabahnews.net",
+    "titre": "Experts call for CPEC 2.0 to deliver industry and a thriving blue economy",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Wed, 23 Dec 2026 10:27:16 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPalhtMThIU25hRy1mU1gwTzNOTFFoX0kwaGtRdnBSMHRfNzZJdks1TlFwbXNQTzM3QWU4MktjbTE1UGNNd29LLVNrT25ZYW9BcmFqTXRKemFJR3pBcElzaVB3SnlmSnJSdWFDNEdITUh3aWM5dmYtMmZnakJvRDlOQkhyYjBkczRBV003cmxPT1c1d3N0TUF0YVRDYmIyVFhkXzFYUlFEMlpabnRFR0E?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "Moldova 1",
+    "titre": "Moldova allocates €10.21 million for river and lake restoration",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Fri, 25 Dec 2026 07:10:31 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDlGd2JEVjdIRHkwakQzS3M2bnNOOHl3dHZ1czlXM0N3MXRFS29fRFRua2RIcC1RdEUya0F4ZVRqazNWX1UwaVNPUERtazRlQlM2ZFI3dy1VaHVHbmN0eEtURERDenVYeTB1Y2dfTnc1YjdBeURmZzhNd19YajF1TFQyN1RMN2ozaDFEa20zVEZXY0dz?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "Gulf News",
+    "titre": "Dubai launches new conservation plan to protect eight nature reserves",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Wed, 23 Dec 2026 10:35:46 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZWZwa0xCLXlCV002WDN0ajQ5OXVWb25NbHM3MWZidkNtdi1kazVUYzl1ZDl4bkp4NUxxeU5sTFBMNi1lN2k5TF92S0V3eFlXeUJldzU3VVJjVmN4MjZVZC1vOUIyWEI4aHNPWVhhOG1WWGJLbTFNWk5oV1haUlBxLVlaWUhHYUl0NF9DVTFoaDJKX0RGQ18wd2FPZUJVU2J3T19oUVAzbVlKUDkxT0t3WjJ3VXBkeXJSV1HSAcwBQVVfeXFMTWVCUkZ5dkdxNnRudkRob1N3REFER1RvYkp0MzZxY2syamVaTXhrUjdjUmRJYlNORTdjdEczQjRSSmF3Q2JkaUJMZ3pJMi1EQ2RPd0wzMFRHOVBVbXBuY0JuRkdpNWE4U2tMdm12MGlSV0VHYUZieHk4MlIySXBQQnJEcWlYaE9pY0dWV0dDRGUzMTkwZ0xzYkszOXhwVHVTOTJOZ185ODZVXzEtdldYRXZkSUp6WU9KR1gwYnQ1WF9WY19lMS1LT3huUWta?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UE",
+    "source": "Laodong.vn",
+    "titre": "Dong Nai Nature - Culture Reserve recognized as ASEAN Heritage Garden",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 25 Dec 2026 11:24:27 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSnh6TTlBSkdpSldrVDJ2aFduZW1hcDVsb0s0RWMzbDdGNWZTRDlmTGNqZXN3bkdnSUQyM2ZHRmR0RmpuNjhZVGFGZWF3Z3N1eENkQXNJUVJjRlBPZ2RLOERiYU91WkJvelIwYjQzU2FnT2FmZlBUVEdFTHYwNFpmLW9SY3NyYUxzRkQ0aTNidmZQekZMNnFkWTlUWXBYcTFZWWhLUjlrSkN0cTg4WmpXcENQR2h5a0dBR0tJ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-25 12:45",
+    "pays": "UK",
+    "source": "Global Green Growth Institute",
+    "titre": "Rwanda strengthens institutional capacity to mobilize climate and nature finance",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 24 Dec 2026 12:11:21 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGtVdUdMTGV0Nmk0UFNnWnBZQ2lvSEtWeVNDNnVUekxkd1FxaTRwOW1hT2R4dGpNeG1aOVVvR0tKLXdoZy05RUI0ZVN1bmpoWkVJNzIxbUN2NXJKWjdicmZ5OTZic1FON3F5ZnJFZDhHZEJybzlKNTBmM3B6aWlWbDA3d21LMHhJWHZqem51U0dGT0VTMWJYcnNkS3RQM1JJNmZSQnRVNEQ1NDhxVmhzR3pB?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
   }
 ]
