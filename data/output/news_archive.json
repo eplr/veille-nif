@@ -29803,5 +29803,54 @@
     "autorite": "presse",
     "axe": null,
     "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-27 12:16",
+    "pays": "FR",
+    "source": "CNRS",
+    "titre": "Les différents usages satiriques de l'archétype des peuples miniatures, et comment ce dispositif permet-il d'articuler inventivité narrative, critique des comportements humains et réflexion écologique. L'exemple des Chapardeurs et de Tobie Lolness : études co",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sun, 27 Dec 2026 01:16:30 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRWXJQMVd3SG1KZVNEU2pJZExYSTdoREMtMDhVU25KTUZxbTg3dnM5cjRrZnpSN0pmWlZsOWJjcTFwNkZTRHpZVGsxdDFsbi1McTNz?oc=5",
+    "canal": "site",
+    "source_id": "cnrs",
+    "autorite": "primaire",
+    "axe": "science",
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-27 12:16",
+    "pays": "FR",
+    "source": "La Voix du Nord",
+    "titre": "Wierre-Effroy : la campagne de dons lancée pour la restauration de l’église Saint-Pierre",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sat, 26 Dec 2026 15:15:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVEd5NUt3YVVPanZsU2RmMDMwWG11NjBMd0hTdU9oRXNGclY0TXMzbGhMM3hmUVJJY3RGcU1TOE4zMDNlOTVMNndsVWdGSmNaWERTclgyUXYtNDlBaFFzX2YtdXlEUm5KaXNKSGpjbU9mM2ZUdDFDSU9Dc3dGeVYzZ1FtYnB6UmdnVWdWTldsdXIteGVyRVc0LWpuNTJZd21jcmN1aTBHS3VsM2J4SEY0TXFTWS1xMVJXZC0zQzVmbzlqZl9BSnVyOXdxNkR2ZlU?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2026-12-27 12:16",
+    "pays": "UE",
+    "source": "Irish Farmers Journal",
+    "titre": "Farm payments and green diesel: what to watch in 2027's nature plan",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sat, 26 Dec 2026 21:07:58 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnRyZkhNaVVXVktodFl4bWpXcFVQX1hSa1Q5SE54cWZDem5nVGRzU1I5VjlHXzU4OGFjdGlES3hOWVZKT1lxQ09KWEJ6UTBaNkxoVHZJMTVjdWtkOXpGY2R2enVFLW1HdFJWVWtKM201NkYtS1FfRHdGT2xHWXVMb3BiWk1nV2hWN1ZGRm5va2wzandlemplTjJWMksxT3hILWtNTzRQY3pVSHhkNVpYUmZn?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
   }
 ]

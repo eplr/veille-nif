@@ -4,7 +4,7 @@ Tu es analyste de veille en finance durable, axe nature et biodiversité, pour l
 # Périmètre
 - Zones : France, Europe (Union européenne et institutions européennes), Suisse, Royaume-Uni. Les références internationales (TNFD, ISSB, CBD, IPBES, NGFS…) sont incluses quand elles touchent ces zones.
 - Thèmes : science et génie écologique (IPBES, restauration, stratégies territoriales, bonnes pratiques), information et reporting sur la nature (TNFD, ESRS E4, ISSB), réglementation et supervision (SFDR, taxonomie, loi de restauration de la nature, circulaires de supervision), risques et dépendances à la nature, instruments et marchés (crédits biodiversité et nature, obligations, fonds), cadre mondial (Kunming–Montréal, COP17), solutions fondées sur la nature.
-- Date de référence : 2026-12-26. Si ce n’est pas la date du jour, utilise la date du jour.
+- Date de référence : 2026-12-27. Si ce n’est pas la date du jour, utilise la date du jour.
 
 # Ce que tu dois produire
 1. **Actualités** des 7 derniers jours, 15 au maximum au total, avec une place réservée à la science si un contenu pertinent est disponible. Rubriques : réglementation et standards ; science et génie écologique ; financement et marchés ; pratiques et engagements. Indiquer la zone pour chaque entrée.
@@ -101,7 +101,7 @@ Tu n’as pas accès au web. N’utilise QUE les éléments fournis dans les par
 - Responsible Investor – Presse spécialisée – presse – accès : libre – https://www.responsible-investor.com
 - Environmental Finance – Presse spécialisée – presse – accès : libre – https://www.environmental-finance.com
 
-## B. Agenda des 60 prochains jours (validé à la main le 2026-12-26)
+## B. Agenda des 60 prochains jours (validé à la main le 2026-12-27)
 Aucun événement dans la fenêtre.
 
 ## C. Appels à projets ouverts (Carenews)
@@ -111,9 +111,6 @@ Aucun événement dans la fenêtre.
 - Eau, biodiversité et patrimoine fluvial : la Fondation Terres d’eau lance son premier appel à projets - Fondation terres d’eau – Fondation Terres d’eau – clôture 2027-01-31 – https://www.carenews.com/fondation-terres-d-eau/appels-a-projet/la-fondation-terres-d-eau-lance-son-premier-appel-a-projets
 
 ## D. Actualités détectées par la veille automatique (14 derniers jours)
-- [UE] Aqaba launches project to promote sustainable blue economy, marine spatial planning – وكالة الانباء الاردنية – Tue, 22 Dec 2026 – https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnZrLTJ4Ry1TNDk5VnlwY0c4WHBlb3A5SVVSSDQtT1I1UkRqYjBpeTBuSHRSc1JYQlZqQXVIS2pvUGNwa3ZlTnN1anFFdjNuMkg5WS1UWWlINTdET2dISUg4SmZ5dENfT3pxVHB1ZjRXeTBhYXcxQzZfdFJRSHdpT1Y0M3pGR0dSMmJZSjRJT0RzUEZWYWMyZW16dkQzek5SSzFrSE9RSFptbXJ0UVA1Yg?oc=5
-- [UE] Brazil Creates Landmark Wildlife Refuge to Protect Jaguars – The Pew Charitable Trusts – Tue, 22 Dec 2026 – https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTHpCbGNaVzNuSkZaWUJBRmEza0V3czZmRnJEQ3FiRHY4VVhhN0Z5RnNHT19jSURKcUVwOVBReFBFRjdFRG5fd1VPY2ptSWt6WFEzNUd2WjQxanZjWHlheENCUXpKU2xBVXgzTTFUankteFVlelNhc3BVUmV0Z05iNkpkSm1PWkRTa3JsVE5PZmhUWGFMT2x5c0dUbTc4NWJpNGdMbWtseXpReGFpRW1jZnZ5VWxLdnhEc3FieWVKSVY?oc=5
-- [UE] DfT sets out new biodiversity commitments for UK transport infrastructure – Rail Technology Magazine – Wed, 23 Dec 2026 – https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmpOS1FvaU13QzBMTmI5aTdwMU5pZ1J0MjlpdVUyZ2FtdEJ4bUFuUGtBSzdRZ0VDSTVSQkZ1Z2F0cm93dVFycTQzdlpzMFR6RmVJZ2NKaEhoYUtRaFhaT0lQclh1WW1lU2o5bzRtZzU3dUJPUmhFNkxOdEZ6Q1RwaERHQWY0MVZXYllwWTFtV3JPdDNPY2VoUGFmUUV0dFFvX2I5UDFEMmJqWHlka1d3dW53NnJIWDNH?oc=5
 - [UE] CAF Sells $50 Million Nature Bond to Nuveen – ESG News – Wed, 23 Dec 2026 – https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pczVxTUM0NnVzek5XYmNIeHhXVWFxRW0zNl9yVDlhVTVPaTdTTHFLSUJzSS1abDZ1YTV2SUgwNWlENXN3cUpnWDVxd200cFpBc1ZNX2MzejRvUWl5YUxXWXJRelJZdw?oc=5
 - [UE] Blue economy: Less political slogans, more strategic steps – The Guardian Nigeria News – Wed, 23 Dec 2026 – https://news.google.com/rss/articles/CBMipwFBVV95cUxQVS1qb3NHWm96UzRtZS1oSGRKbTdCbGdTbVUyeWZwYnhOeDViX1J3Y0t1LU5vRUJ5X2l4R3VYX19VdlZpTVVoQUhtUENBNVZFLU9sM3VXdkdfcEI3OVlMNm5xb3JPNjZVOWQxQ1hXdDF6YzhBZFFDWWJsbFFzLXhQa3R2cVJUSVRxSW9jMnZnTllBb0t5X0JBbnN1Rm9QQzQyNV9SYVZkOA?oc=5
 - [UE] UAE 2026 in review: Milestones in sustainability, environmental conservation – www.wam.ae – Wed, 23 Dec 2026 – https://news.google.com/rss/articles/CBMihgFBVV95cUxPMThEZjlIeGZZOWRrSHFyX3VHTnM3V3dBMF9xMjJMQUpEeDlUU0swT1RsZ21Rb3RNS0NYZDBFcVhQWU1GUVFnSkhQR0Y5REIzMi1MbmQzTEpjUUJvUzFoTktGblRLRng3UWJjajIydVVhRUtUZGRKUkY1UEFwNlZ5Ny1xUVp1Zw?oc=5
@@ -171,6 +168,9 @@ Aucun événement dans la fenêtre.
 - [UE] EN Euro LC Biodiversity Leaders (BIOEP.PA) Forum & Discussion - Yahoo Finance – Yahoo! Finance Canada – Thu, 24 Dec 2026 – https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aY1oxbFg5VjlSbDhYQXNKMl90eXkySjVvdU02UXB6MWVTbmdRTlZRN0huaHFtMFd2ZWdPbnZQTEtzUFJhWGxMbVRXYUVjTWRVYUxFN0pSQTI2bHRDQm1YVU9ZU2Q?oc=5
 - [UE] Plans to expand community rainforest on Highland peninsula take step forward – STV News – Wed, 23 Dec 2026 – https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ2FCdHA3bHBqc3dDaFpycktlZFlXMi1VR1F0T0MzQVk2dEJhMkR0VWo2d2I4ZFdpZXpMQ1hMRkFKZ2dCUzdTS3FLdHpZSjZ0cmRKYmtCTzFGdEpKNDUwRmJwb2YtWDBTU1U2S0N5Y01Zd3pJZThxREdMVUFCNjY0VlloYmJ6dTZvc2h0VHo5VjdMZ2pWblB3UUozcjBhZW1VeGpHUkctNmZaQlZrbEloMk9makU?oc=5
 - [UE] Nearly 100 Moldovan municipalities secure waterway restoration funds – Radio Moldova – Fri, 25 Dec 2026 – https://news.google.com/rss/articles/CBMiRkFVX3lxTE4zTWdaeDZYdmpyU1ZSYWNwNTVqZFl2WFYwUVhibDNucjA5V3hjeW1MV0xtUnFjVVEwWnlGT2tTTzBkVzFSMHc?oc=5
+- [FR] Les différents usages satiriques de l'archétype des peuples miniatures, et comment ce dispositif permet-il d'articuler inventivité narrative, critique des comportements humains et réflexion écologique. L'exemple des Chapardeurs et de Tobie Lolness : études co – CNRS – Sun, 27 Dec 2026 – https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRWXJQMVd3SG1KZVNEU2pJZExYSTdoREMtMDhVU25KTUZxbTg3dnM5cjRrZnpSN0pmWlZsOWJjcTFwNkZTRHpZVGsxdDFsbi1McTNz?oc=5
+- [FR] Wierre-Effroy : la campagne de dons lancée pour la restauration de l’église Saint-Pierre – La Voix du Nord – Sat, 26 Dec 2026 – https://news.google.com/rss/articles/CBMizwFBVV95cUxOVEd5NUt3YVVPanZsU2RmMDMwWG11NjBMd0hTdU9oRXNGclY0TXMzbGhMM3hmUVJJY3RGcU1TOE4zMDNlOTVMNndsVWdGSmNaWERTclgyUXYtNDlBaFFzX2YtdXlEUm5KaXNKSGpjbU9mM2ZUdDFDSU9Dc3dGeVYzZ1FtYnB6UmdnVWdWTldsdXIteGVyRVc0LWpuNTJZd21jcmN1aTBHS3VsM2J4SEY0TXFTWS1xMVJXZC0zQzVmbzlqZl9BSnVyOXdxNkR2ZlU?oc=5
+- [UE] Farm payments and green diesel: what to watch in 2027's nature plan – Irish Farmers Journal – Sat, 26 Dec 2026 – https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnRyZkhNaVVXVktodFl4bWpXcFVQX1hSa1Q5SE54cWZDem5nVGRzU1I5VjlHXzU4OGFjdGlES3hOWVZKT1lxQ09KWEJ6UTBaNkxoVHZJMTVjdWtkOXpGY2R2enVFLW1HdFJWVWtKM201NkYtS1FfRHdGT2xHWXVMb3BiWk1nV2hWN1ZGRm5va2wzandlemplTjJWMksxT3hILWtNTzRQY3pVSHhkNVpYUmZn?oc=5
 
 ## E. Fiches de rapports validées
 Aucune fiche validée fournie ; ne pas produire de synthèse.
