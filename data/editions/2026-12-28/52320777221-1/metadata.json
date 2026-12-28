@@ -1,0 +1,12 @@
+{
+  "edition": "2026-12-28",
+  "captured_at": "2026-12-28T15:02:54.915589+00:00",
+  "preview": false,
+  "notion_outcome": "skipped",
+  "email_outcome": "success",
+  "source_commit": "2dc3a54d47e7eeb2129de82223a55fc9428f32a3",
+  "run_url": "https://github.com/eplr/veille-nif/actions/runs/52320777221/attempts/1",
+  "files_sha256": {
+    "newsletter.html": "5d42beabcd0cdda4a68ec16552eb7821bc0a8fc195151f35b5821679fb1909af"
+  }
+}
