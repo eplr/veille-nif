@@ -31327,5 +31327,150 @@
     "autorite": "presse",
     "axe": null,
     "acces": "libre"
+  },
+  {
+    "date_detection": "2027-01-02 12:44",
+    "pays": "FR",
+    "source": "Office français de la biodiversité",
+    "titre": "Vanneau huppé (Vanellus vanellus)",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 01 Jan 2027 18:35:17 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwM2hqQ3BSMnNuRVRqaHoxNm54dkdQZTg3bnRCbWRpc056Nnlfd2g5cU5QaEdKVVl0UlhnUXNLTnFYSXFEYnZHal9iQWRnVl83OEg0?oc=5",
+    "canal": "site",
+    "source_id": "ofb",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2027-01-02 12:44",
+    "pays": "INT",
+    "source": "Convention sur la diversité biologique",
+    "titre": "加纳 | BCH-DEC-GH-277572 | 各国的决定或其它通讯往来",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 01 Jan 2027 20:13:48 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vTFFLVmpQZkVDZ1lWekprVGp3U1pzTnFTUVNablFWQ3hkYjhxWmNvUWdELVFacE41RFpidERaVFdVRzRiZXVNQVFOUUJrd1VCNEtpZjdaTlJCdVdaT2hFSG1Fa3BZX3FORlE?oc=5",
+    "canal": "site",
+    "source_id": "cbd",
+    "autorite": "primaire",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2027-01-02 12:44",
+    "pays": "FR",
+    "source": "CNRS",
+    "titre": "Séminaire Écosophie : une écologie plurielle (III)",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sat, 02 Jan 2027 01:07:54 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGVGOHlBRWdFUTVRaXJxY25lYTdRQkZFdWZvaGd5M29UVE5ITzd1cXFqXzNDdTZOV09ISU9BcDdyWkNBOHBfMkRzNW1SYjJNMnBYcDR5d0RiZktwVEFxckRYLVQtVmZmWkVsWTd5SmpuZ2ZxbkFib1U3dXI4TjktTm1mYVc4aVpqZ0stbmYwQWxOeW1rZnNDeXJuS0NHMGgwQm1HWjdWZEVKTThWRW9GcHBCRG9vQW5EdUtVY2NHQjV0eXM?oc=5",
+    "canal": "site",
+    "source_id": "cnrs",
+    "autorite": "primaire",
+    "axe": "science",
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2027-01-02 12:44",
+    "pays": "FR",
+    "source": "Vert",
+    "titre": "Incendies, sécheresse, inondations… Retrouvez toutes les conséquences d’El Niño sur notre carte du monde interactive",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Fri, 01 Jan 2027 13:34:00 +0000",
+    "lien": "https://vert.eco/climat/incendies-secheresse-inondations-retrouvez-toutes-les-consequences-del-nino-sur-notre-carte-du-monde-interactive/",
+    "canal": "rss",
+    "source_id": "vert",
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2027-01-02 12:44",
+    "pays": "FR",
+    "source": "Alternatives économiques",
+    "titre": "Philippe Grandcolas : « Tant que la biodiversité n’a pas atteint un point de bascule, la catastrophe n’est pas assez tangible",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sat, 02 Jan 2027 06:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUS1wZTRUMkJTZ3JINExUM2JVZnBRcjkxeW9yc1oxYzZQcWYtZ29UOW56ZF8yU2dKWE9OYzJWQzd3cHNWelZmZnREemtQbnhVRm9fTlR4VlRzNDhDT1NKR1Q2RTZQUXJ2MHJ0aEJqVUVDLUZVcmUtNUFSbGYyZUwyV08xRm1BaHNURU5ZU25kQ0dsVDB1aFRxcXFETDhIaUlkdUM2akE1QkpYYjBpSXcwalFZWXI0MEx3X3hKLUFVV0VpajljMzVPakc3N2YwSEQtY084?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2027-01-02 12:44",
+    "pays": "FR",
+    "source": "L’Écho Républicain",
+    "titre": "Saint-Cyr-la-Rosière : une convention pour financer la restauration de l'église avec des déductions fiscales",
+    "themes": [
+      "Solutions fondées sur la nature",
+      "Science et génie écologique"
+    ],
+    "date_publication": "Sat, 02 Jan 2027 04:52:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcjA0dlV0Z0Z0SjhYLTRyOVkyT0JmbzAyRklXNVRmRlVpOVktOXF6eHBySVdmVlA1WmthYXZ3cWI2TW56ZjQxM3RpRHdFT1FZck1zTUM3bzF4cTJxX2ZrSnVJMTZQdXJ6b1AxZlVxYUdYNHlITjZ4Mk1hM2QtYXVYOVFXaTVVOHZtMWFES1UxNlhoMmEyVFBEWmhFSEZVLXJUSzBhbFIzOTg0RGMxZlNXWnBGZHAtV2JFT1hTWDFvTzFOazV1NWduWU5TWkN2NFp4VEhNYV9Ubld3cU82MUFLWS1aTFAybHdpU19iMzI0U1BqRmNNcWlKYjFXWWZOTmp0aWNlRTVCZGdXM1pzQUN2Tw?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2027-01-02 12:44",
+    "pays": "UE",
+    "source": "African Development Bank Group",
+    "titre": "Biodiversity | AfDB",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Thu, 31 Dec 2026 08:00:00 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtNDAtdEdzX1o3NWk5N1kxc0JqYkxhaVM3RHhfaEh1UzVvZXEta3o4U3NRejR3YTNJa19UQklueC1vMDJVT3dITFprQjdmN3VnTWFORXo2cU15Y19xUU00ZGpyUWxiNEp2Zmc?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2027-01-02 12:44",
+    "pays": "UE",
+    "source": "Blue and Green Tomorrow",
+    "titre": "Genetic Rescue Tools and Endangered Red Wolf Biodiversity",
+    "themes": [
+      "Autres signaux"
+    ],
+    "date_publication": "Sat, 02 Jan 2027 11:18:52 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU21DbHNKdTdVX3phU25EQXd3ZGljeFByeXNWckNNSGNOM2tueHJqLTJ3WGVZaFd2X04yVW82Mm1fOVZpaWk3STBXT25TVW02WkpzczZLaEJiUnQzeEV1eXkzeFJuYnBiY3dpY3JiZVd0MzdPQndlLWV3YlFyb0xobTdadVpramFtU3hqTm15dnRLUE9ZdFZreQ?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
+  },
+  {
+    "date_detection": "2027-01-02 12:44",
+    "pays": "UE",
+    "source": "Earth Day",
+    "titre": "Positive News You Can Use: Conservation Comebacks and Renewable Victories",
+    "themes": [
+      "Science et génie écologique"
+    ],
+    "date_publication": "Thu, 31 Dec 2026 20:38:06 GMT",
+    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOXlvSHU3aktDekdrMDFXTnZUVWYwYzh4VXhJaS1kZzdtWkJKMjBaaTVJWmMzVGpWdmk5M21lSm55ekVMMURHRDRhSl9OdFVvNE1QUmVaMENOMUpkMzhXV3dNRGU4ZEdJT3BsVUpFUXpjS3ZSTzFOMk1fZThERURJd3ZXalIyaXJ6dkQ4LUUwczc3clQtZmtrcVhlWDF6Rmc?oc=5",
+    "canal": "zone",
+    "source_id": null,
+    "autorite": "presse",
+    "axe": null,
+    "acces": "libre"
   }
 ]
